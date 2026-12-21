@@ -11,7 +11,10 @@ from __future__ import annotations
 import json
 
 
-BASE = "https://scnu-kiosk.example/ontology#"
+# 온톨로지 IRI: GitHub Pages 주소(github.com/Hyeonseo1021/scnu-campus-ai-guide).
+# 이 주소를 열면 ontology/index.html(안내)과 ontology/campus.ttl 이 나온다
+ONTOLOGY_IRI = "https://hyeonseo1021.github.io/scnu-campus-ai-guide/ontology"
+BASE = ONTOLOGY_IRI + "#"
 DAY = {"mon": "Monday", "tue": "Tuesday", "wed": "Wednesday", "thu": "Thursday", "fri": "Friday",
        "sat": "Saturday", "sun": "Sunday"}
 # 시설 종류: schema.org 클래스 계층을 재사용(없는 것만 scnu:). 값 = (한국어 이름, 상위 클래스)
@@ -45,7 +48,7 @@ FACILITY_TYPES = {
 UNIT_CLASS = {"school": "School", "college": "College", "department": "AcademicDepartment", "major": "Major"}
 
 TBOX = """
-<https://scnu-kiosk.example/ontology> a owl:Ontology ;
+<https://hyeonseo1021.github.io/scnu-campus-ai-guide/ontology> a owl:Ontology ;
     rdfs:label "국립순천대 캠퍼스 안내 키오스크 온톨로지"@ko , "SCNU campus kiosk ontology"@en ;
     rdfs:comment "ontology/campus.yaml 에서 tools/export_owl.py 로 생성. 키오스크 답변은 이 개체·관계에서만 사실을 가져오고 근거 검증(G1~G3)을 통과해야 한다."@ko ;
     dct:source "국립순천대학교 홈페이지(캠퍼스맵·전화번호안내·학사안내·학사일정·공지사항), 2026-12 확인"@ko .

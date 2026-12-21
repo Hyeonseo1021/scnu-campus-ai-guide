@@ -117,6 +117,7 @@ def main():
     (dest / "ontology" / "docs").mkdir(parents=True, exist_ok=True)
     (dest / "ontology" / "docs" / "README.md").write_text(DOCS_README, encoding="utf-8")
     (dest / ".gitignore").write_text(GITIGNORE, encoding="utf-8")
+    (dest / ".nojekyll").write_text("", encoding="utf-8")  # GitHub Pages 가 파일을 그대로 내보내게(온톨로지 IRI 주소)
     (dest / MARK).write_text("tools/make_public.py 가 만든 폴더. 다시 만들면 .git 말고는 지워진다.\n", encoding="utf-8")
     # OWL 파일도 정리한 YAML 로 다시 만든다(소개 문장이 남지 않게)
     import os

@@ -1,4 +1,4 @@
-@prefix scnu: <https://scnu-kiosk.example/ontology#> .
+@prefix scnu: <https://hyeonseo1021.github.io/scnu-campus-ai-guide/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -8,7 +8,7 @@
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://scnu-kiosk.example/ontology> a owl:Ontology ;
+<https://hyeonseo1021.github.io/scnu-campus-ai-guide/ontology> a owl:Ontology ;
     rdfs:label "국립순천대 캠퍼스 안내 키오스크 온톨로지"@ko , "SCNU campus kiosk ontology"@en ;
     rdfs:comment "ontology/campus.yaml 에서 tools/export_owl.py 로 생성. 키오스크 답변은 이 개체·관계에서만 사실을 가져오고 근거 검증(G1~G3)을 통과해야 한다."@ko ;
     dct:source "국립순천대학교 홈페이지(캠퍼스맵·전화번호안내·학사안내·학사일정·공지사항), 2026-12 확인"@ko .

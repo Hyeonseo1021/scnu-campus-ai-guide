@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국립순천대 캠퍼스 안내 온톨로지</title>
+<link rel="alternate" type="text/turtle" href="campus.ttl">
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;max-width:860px;margin:40px auto;padding:0 20px;color:#14213d;line-height:1.65}
+  h1{font-size:28px;margin-bottom:4px} h2{font-size:20px;margin-top:32px}
+  .sub{color:#5b6785} code{background:#f1f4fa;padding:1px 6px;border-radius:4px}
+  .note{background:#fff0eb;border:1px solid #ffc9b9;border-radius:10px;padding:10px 14px}
+  .btn{display:inline-block;background:#2a6fde;color:#fff;text-decoration:none;padding:8px 16px;border-radius:8px;margin:6px 8px 0 0}
+  table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid #dfe6f3;padding:7px 8px;text-align:left;vertical-align:top}
+  th{color:#5b6785;font-weight:600}
+</style>
+</head>
+<body>
+<h1>국립순천대 캠퍼스 안내 온톨로지</h1>
+<p class="sub">SCNU campus guide ontology · OWL 2 (Turtle)</p>
+
+<p class="note">온톨로지·시맨틱 웹 수업 과제로 만든 <b>비공식</b> 온톨로지입니다. 국립순천대학교 공식 자료가 아닙니다.
+사실 정보는 2026년 12월 학교 홈페이지(scnu.ac.kr)에서 옮겼고, 개체마다 출처(<code>dct:source</code>)가 붙어 있습니다.</p>
+
+<p>
+  <a class="btn" href="campus.ttl">campus.ttl 내려받기</a>
+  <a class="btn" href="https://github.com/Hyeonseo1021/scnu-campus-ai-guide">GitHub 저장소</a>
+</p>
+
+<h2>주소</h2>
+<table>
+  <tr><th>온톨로지 IRI</th><td><code>https://hyeonseo1021.github.io/scnu-campus-ai-guide/ontology</code></td></tr>
+  <tr><th>이름공간</th><td><code>@prefix scnu: &lt;https://hyeonseo1021.github.io/scnu-campus-ai-guide/ontology#&gt; .</code></td></tr>
+  <tr><th>재사용한 어휘</th><td>schema.org, SKOS, RDFS, Dublin Core, WGS84</td></tr>
+</table>
+
+<h2>무엇을 담았나</h2>
+<table>
+  <tr><th>클래스</th><td><code>Building</code>·<code>Area</code>·<code>Facility</code>·<code>Room</code> (장소), <code>AdministrativeOffice</code>·<code>School</code>·<code>Major</code> 등 (조직),
+    <code>Service</code> (업무 문의 창구), <code>Procedure</code>·<code>CalendarEvent</code> (절차·학사일정), <code>Document</code> (안내 문서),
+    schema.org 시설 종류 계층(<code>Restaurant</code> ⊑ <code>FoodEstablishment</code> 등)</td></tr>
+  <tr><th>관계</th><td><code>locatedIn</code>(역관계 <code>contains</code>), <code>partOf</code>(이행적, 역관계 <code>hasPart</code>), <code>handledBy</code>, <code>provider</code>(역관계 <code>offers</code>), <code>about</code>·<code>publishedBy</code></td></tr>
+  <tr><th>연쇄 공리</th><td><code>areaContains</code> = <code>hasMember</code> ∘ <code>contains</code>, <code>processedIn</code> = <code>handledBy</code> ∘ <code>locatedIn</code>, <code>usesBuilding</code> = <code>hasPart</code> ∘ <code>locatedIn</code></td></tr>
+  <tr><th>정의된 클래스</th><td><code>WeekendOpenFacility</code> ≡ <code>Facility</code> ⊓ ∃<code>openingHoursSpecification</code>.<code>WeekendHours</code></td></tr>
+</table>
+<p class="sub">역관계·연쇄 관계와 정의된 클래스의 소속은 데이터에 적지 않고 OWL 2 RL 추론기가 만듭니다. 설계와 평가는 저장소의 <a href="https://github.com/Hyeonseo1021/scnu-campus-ai-guide/blob/main/ONTOLOGY.md">ONTOLOGY.md</a>에 있습니다.</p>
+</body>
+</html>
