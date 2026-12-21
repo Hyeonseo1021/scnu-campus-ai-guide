@@ -1,0 +1,514 @@
+# tools/crawl_docs.py 가 만든 RAG 문서 목록. 직접 고치지 말고 다시 실행한다.
+# publishedBy·about 은 온톨로지 개체 id. 온톨로지는 이 관계로 RAG 검색 범위를 정한다.
+documents:
+- id: doc_haksa_1359
+  title: 증명서
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1418&cntntsId=1359
+  path: 학사정보 > 증명서 > 제증명발급
+  file: docs/doc_haksa_1359.md
+  publishedBy:
+  - academic_affairs
+  about:
+  - proc_certificate
+  phone: 061-750-3033
+  updated: '2023-03-10'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1287
+  title: 학생증
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1420&cntntsId=1287
+  path: 학사정보 > 증명서 > 학생증 > 학생증
+  file: docs/doc_haksa_1287.md
+  publishedBy:
+  - student_support
+  about:
+  - proc_student_id
+  phone: 061-750-3062
+  updated: '2024-05-23'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1289
+  title: 교육과정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1423&cntntsId=1289
+  path: 학사정보 > 교육과정 > 적용교육과정
+  file: docs/doc_haksa_1289.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2020-07-23'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1291
+  title: 편입생 교육과정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1425&cntntsId=1291
+  path: 학사정보 > 교육과정 > 편입생 교육과정
+  file: docs/doc_haksa_1291.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2021-09-14'
+  retrieved: '2026-12-21'
+- id: doc_haksa_5623
+  title: 다전공
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=9986&cntntsId=5623
+  path: 학사정보 > 다전공 > 다전공 가이드
+  file: docs/doc_haksa_5623.md
+  updated: null
+  retrieved: '2026-12-21'
+- id: doc_haksa_1292
+  title: 복수전공
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1427&cntntsId=1292
+  path: 학사정보 > 다전공 > 복수전공
+  file: docs/doc_haksa_1292.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-04-08'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1293
+  title: 융합·연계전공
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1428&cntntsId=1293
+  path: 학사정보 > 다전공 > 융합·연계전공
+  file: docs/doc_haksa_1293.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2026-04-02'
+  retrieved: '2026-12-21'
+- id: doc_haksa_3444
+  title: 나노·마이크로디그리
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=6112&cntntsId=3444
+  path: 학사정보 > 다전공 > 나노·마이크로디그리
+  file: docs/doc_haksa_3444.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2026-09-28'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1294
+  title: 수업/수강/성적
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1430&cntntsId=1294
+  path: 학사정보 > 수업/수강/성적 > 수업시간표
+  file: docs/doc_haksa_1294.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3032
+  updated: '2022-03-02'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1296
+  title: 수강신청안내
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1432&cntntsId=1296
+  path: 학사정보 > 수업/수강/성적 > 수강신청안내
+  file: docs/doc_haksa_1296.md
+  publishedBy:
+  - academic_affairs
+  about:
+  - proc_course_registration
+  phone: 061-750-3032
+  updated: '2018-10-16'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1297
+  title: 재이수
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1433&cntntsId=1297
+  path: 학사정보 > 수업/수강/성적 > 재이수
+  file: docs/doc_haksa_1297.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-03-18'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1298
+  title: 이수구분정정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1434&cntntsId=1298
+  path: 학사정보 > 수업/수강/성적 > 이수구분정정
+  file: docs/doc_haksa_1298.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-03-18'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1299
+  title: 계절학기
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1435&cntntsId=1299
+  path: 학사정보 > 수업/수강/성적 > 계절학기
+  file: docs/doc_haksa_1299.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3036
+  updated: '2025-02-18'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1300
+  title: 시험 및 성적
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1436&cntntsId=1300
+  path: 학사정보 > 수업/수강/성적 > 시험 및 성적
+  file: docs/doc_haksa_1300.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3036
+  updated: '2025-02-18'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1301
+  title: 강의평가
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1437&cntntsId=1301
+  path: 학사정보 > 수업/수강/성적 > 강의평가
+  file: docs/doc_haksa_1301.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3031
+  updated: '2023-03-14'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1302
+  title: 외부시험성적 학점인정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1438&cntntsId=1302
+  path: 학사정보 > 수업/수강/성적 > 외부시험성적 학점인정
+  file: docs/doc_haksa_1302.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3036
+  updated: '2025-02-18'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1303
+  title: 국내/국외 학점교류
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1439&cntntsId=1303
+  path: 학사정보 > 수업/수강/성적 > 국내/국외 학점교류
+  file: docs/doc_haksa_1303.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3034
+  updated: '2023-04-07'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1304
+  title: 편입생 학점인정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1440&cntntsId=1304
+  path: 학사정보 > 수업/수강/성적 > 편입생 학점인정
+  file: docs/doc_haksa_1304.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-03-21'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1305
+  title: 교직과정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1441&cntntsId=1305
+  path: 학사정보 > 교직과정
+  file: docs/doc_haksa_1305.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3034
+  updated: '2025-02-07'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1306
+  title: 졸업
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1443&cntntsId=1306
+  path: 학사정보 > 졸업 > 졸업안내
+  file: docs/doc_haksa_1306.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-09-16'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1307
+  title: 학위취득 유예
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1444&cntntsId=1307
+  path: 학사정보 > 졸업 > 학위취득 유예
+  file: docs/doc_haksa_1307.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-09-16'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1308
+  title: 졸업자격인증제
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1445&cntntsId=1308
+  path: 학사정보 > 졸업 > 졸업자격인증제
+  file: docs/doc_haksa_1308.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2025-09-16'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1309
+  title: 학적
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1447&cntntsId=1309
+  path: 학사정보 > 학적 > 전공배정
+  file: docs/doc_haksa_1309.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3033
+  updated: '2025-05-29'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1310
+  title: 모집단위간이동(전과)
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1448&cntntsId=1310
+  path: 학사정보 > 학적 > 모집단위간이동(전과)
+  file: docs/doc_haksa_1310.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3033
+  updated: '2025-05-29'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1311
+  title: 휴학/복학
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1449&cntntsId=1311
+  path: 학사정보 > 학적 > 휴학/복학
+  file: docs/doc_haksa_1311.md
+  publishedBy:
+  - academic_affairs
+  about:
+  - proc_leave
+  - proc_return
+  phone: 061-750-3033
+  updated: '2026-09-21'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1312
+  title: 자퇴/제적
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1450&cntntsId=1312
+  path: 학사정보 > 학적 > 자퇴/제적
+  file: docs/doc_haksa_1312.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3033
+  updated: '2023-03-10'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1313
+  title: 재입학
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1451&cntntsId=1313
+  path: 학사정보 > 학적 > 재입학
+  file: docs/doc_haksa_1313.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2024-10-22'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1314
+  title: 학적부기재사항정정
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1452&cntntsId=1314
+  path: 학사정보 > 학적 > 학적부기재사항정정
+  file: docs/doc_haksa_1314.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3033
+  updated: '2023-03-14'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1315
+  title: 서식다운로드
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1453&cntntsId=1315
+  path: 학사정보 > 서식다운로드
+  file: docs/doc_haksa_1315.md
+  updated: '2025-07-11'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1316
+  title: 자주하는 질문
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1456&cntntsId=1316
+  path: 학사정보 > 자주하는 질문 > FAQ > 졸업(교육수강)
+  file: docs/doc_haksa_1316.md
+  publishedBy:
+  - academic_affairs
+  phone: 061-750-3035
+  updated: '2024-10-22'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1322
+  title: 장학정보
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1470&cntntsId=1322
+  path: 장학정보 > 장학금안내
+  file: docs/doc_haksa_1322.md
+  updated: '2024-08-06'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1323
+  title: 교내장학금
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1471&cntntsId=1323
+  path: 장학정보 > 교내장학금
+  file: docs/doc_haksa_1323.md
+  publishedBy:
+  - student_support
+  phone: 061-750-3061
+  updated: '2024-08-06'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1389
+  title: 교외장학금
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1563&cntntsId=1389
+  path: 장학정보 > 교외장학금
+  file: docs/doc_haksa_1389.md
+  updated: '2025-06-16'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1324
+  title: 학생지원
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1473&cntntsId=1324
+  path: 장학정보 > 학생지원
+  file: docs/doc_haksa_1324.md
+  publishedBy:
+  - student_support
+  phone: 061-750-3054
+  updated: '2024-05-23'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1325
+  title: 등록금안내
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1474&cntntsId=1325
+  path: 장학정보 > 등록금안내
+  file: docs/doc_haksa_1325.md
+  publishedBy:
+  - finance
+  phone: 061-750-3096
+  updated: '2026-01-29'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1326
+  title: IT 서비스
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1475&cntntsId=1326
+  path: 전산지원 > IT 서비스
+  file: docs/doc_haksa_1326.md
+  publishedBy:
+  - it_center
+  phone: 061-750-5053
+  updated: '2022-09-23'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1734
+  title: 무선랜서비스
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1964&cntntsId=1734
+  path: 전산지원 > 무선랜서비스 > SCNU Wifi > Windows OS
+  file: docs/doc_haksa_1734.md
+  publishedBy:
+  - it_center
+  phone: 061-750-5053
+  updated: '2019-02-12'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1737
+  title: eduroam
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1968&cntntsId=1737
+  path: 전산지원 > 무선랜서비스 > eduroam > Windows OS
+  file: docs/doc_haksa_1737.md
+  publishedBy:
+  - it_center
+  phone: 061-750-5053
+  updated: '2019-02-12'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1327
+  title: 정보서비스
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1476&cntntsId=1327
+  path: 전산지원 > 정보서비스
+  file: docs/doc_haksa_1327.md
+  publishedBy:
+  - it_center
+  phone: 061-750-5053
+  updated: '2025-09-19'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1328
+  title: 클라우드 서비스 이용안내
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1478&cntntsId=1328
+  path: 전산지원 > 클라우드 서비스 이용안내 > Office 365
+  file: docs/doc_haksa_1328.md
+  publishedBy:
+  - it_center
+  phone: 061-750-5052
+  updated: '2022-02-21'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1329
+  title: 매뉴얼
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1479&cntntsId=1329
+  path: 전산지원 > 클라우드 서비스 이용안내 > 매뉴얼
+  file: docs/doc_haksa_1329.md
+  publishedBy:
+  - it_center
+  phone: 061-750-5052
+  updated: '2022-02-21'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1340
+  title: 교육/검사안내
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1497&cntntsId=1340
+  path: 대학생활 > 교육/검사안내 > 성희롱/성매매예방교육 > 1.성희롱/성폭력 상담실
+  file: docs/doc_haksa_1340.md
+  publishedBy:
+  - human_rights
+  phone: 061-750-3161
+  updated: '2022-01-05'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1346
+  title: 예방교육 동영상
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1503&cntntsId=1346
+  path: 대학생활 > 교육/검사안내 > 예방교육 동영상
+  file: docs/doc_haksa_1346.md
+  publishedBy:
+  - human_rights
+  phone: 061-750-3161
+  updated: '2018-10-22'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1347
+  title: 상담 및 심리검사
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1504&cntntsId=1347
+  path: 대학생활 > 교육/검사안내 > 상담 및 심리검사
+  file: docs/doc_haksa_1347.md
+  updated: null
+  retrieved: '2026-12-21'
+- id: doc_haksa_1348
+  title: 시설안내
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1506&cntntsId=1348
+  path: 대학생활 > 시설안내 > 도서관
+  file: docs/doc_haksa_1348.md
+  publishedBy:
+  - c1_library
+  about:
+  - lib_collection
+  - lib_reading_general
+  - lib_media_lounge
+  phone: 061-750-5018
+  updated: '2025-03-20'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1349
+  title: 국제교류교육본부
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1507&cntntsId=1349
+  path: 대학생활 > 시설안내 > 국제교류교육본부
+  file: docs/doc_haksa_1349.md
+  publishedBy:
+  - international_center
+  about:
+  - international_center
+  phone: 061-750-3939
+  updated: '2021-11-23'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1350
+  title: 학생생활관
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1508&cntntsId=1350
+  path: 대학생활 > 시설안내 > 학생생활관
+  file: docs/doc_haksa_1350.md
+  publishedBy:
+  - area_dorm
+  about:
+  - area_dorm
+  phone: 061-750-5063
+  updated: '2026-02-10'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1351
+  title: 고시원
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1509&cntntsId=1351
+  path: 대학생활 > 시설안내 > 고시원
+  file: docs/doc_haksa_1351.md
+  updated: '2018-10-16'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1354
+  title: 보건진료실
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1512&cntntsId=1354
+  path: 대학생활 > 시설안내 > 보건진료실 > 업무내용
+  file: docs/doc_haksa_1354.md
+  publishedBy:
+  - health_clinic
+  about:
+  - health_clinic
+  phone: 061-750-3056
+  updated: '2019-03-28'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1353
+  title: 통학버스
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1511&cntntsId=1353
+  path: 대학생활 > 시설안내 > 통학버스
+  file: docs/doc_haksa_1353.md
+  publishedBy:
+  - general_affairs
+  - student_support
+  phone: 061-750-3054
+  updated: '2026-02-11'
+  retrieved: '2026-12-21'
+- id: doc_haksa_1372
+  title: 장애학생지원센터
+  url: https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1546&cntntsId=1372
+  path: 대학생활 > 장애학생지원센터 > 센터소개
+  file: docs/doc_haksa_1372.md
+  about:
+  - disability_center
+  updated: null
+  retrieved: '2026-12-21'

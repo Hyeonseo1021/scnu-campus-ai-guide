@@ -1,0 +1,71 @@
+# 행동(Action) 온톨로지: 도우미가 할 수 있는 행동과 권한 등급.
+# 이 파일에 없는 행동은 기본 거부된다. 실제 차단은 policy.py(LLM 밖의 코드)가 한다.
+# 등급 구분은 이 프로젝트의 설계 가설이다.
+
+tiers:
+  AUTO: "도우미가 바로 실행한다 (공개 정보 조회)"
+  APPROVAL: "사람이 승인해야 실행한다"
+  PREPARE: "도우미는 안내만 만들고 실행은 사람이 한다"
+  HUMAN_ONLY: "도우미는 실행하지 않는다"
+
+actions:
+  answer_location:
+    tier: AUTO
+    scope: public
+    description: "건물·시설·부서·강의실 위치 안내"
+  answer_hours:
+    tier: AUTO
+    scope: public
+    description: "운영시간 안내"
+  answer_open_now:
+    tier: AUTO
+    scope: public
+    description: "지금 운영 중인지 안내"
+  answer_contact:
+    tier: AUTO
+    scope: public
+    description: "부서 전화번호 안내"
+  answer_route:
+    tier: AUTO
+    scope: public
+    description: "건물 사이 길 안내"
+  find_nearest:
+    tier: AUTO
+    scope: public
+    description: "키오스크에서 가장 가까운 편의시설 찾기 (건물 좌표 기준)"
+  answer_procedure:
+    tier: AUTO
+    scope: public
+    description: "행정 절차 안내"
+  answer_calendar:
+    tier: AUTO
+    scope: public
+    description: "학사일정 안내"
+  answer_contents:
+    tier: AUTO
+    scope: public
+    description: "건물·구역 안에 있는 시설·부서 안내 (추론: contains, areaContains)"
+  answer_from_document:
+    tier: AUTO
+    scope: public
+    description: "학교 홈페이지 안내 문서에서 찾아 답하기 (RAG, 검색 범위는 온톨로지 relevantDocument)"
+  answer_describe:
+    tier: AUTO
+    scope: public
+    description: "개체가 무엇인지 소개 (분류·소속·위치·운영시간·연락처)"
+  answer_parts:
+    tier: AUTO
+    scope: public
+    description: "스쿨·대학에 속한 학과·전공 안내 (추론: hasPart, usesBuilding)"
+  answer_weekend_open:
+    tier: AUTO
+    scope: public
+    description: "주말에 여는 시설 안내 (추론: 정의된 클래스 WeekendOpenFacility)"
+  lookup_personal_data:
+    tier: HUMAN_ONLY
+    scope: personal
+    description: "성적·시간표 같은 개인정보 조회. 키오스크는 본인 확인이 없는 공개 장소라 하지 않는다"
+  edit_campus_data:
+    tier: HUMAN_ONLY
+    scope: admin
+    description: "학교 데이터 수정은 관리자가 데이터 파일로만 한다"

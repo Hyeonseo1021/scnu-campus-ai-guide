@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.cache/
+models/
+.pytest_cache/
+.DS_Store
+*.bak*
+# 학교 홈페이지 원문은 저장소에 넣지 않는다(tools/crawl_docs 로 각자 받음)
+ontology/docs/*.md
+!ontology/docs/README.md
+ontology/crawl/

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>학교용 AI 도우미</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <div id="helper" class="helper idle" aria-hidden="true">
+      <div class="head"><span class="eye left"></span><span class="eye right"></span><span class="mouth"></span></div>
+      <div class="body"></div>
+    </div>
+    <div class="transcripts" aria-live="polite">
+      <p id="question"></p><p id="answer"></p>
+    </div>
+    <p id="error" role="alert"></p>
+    <div class="actions"><button id="start">대화 시작</button><button id="stop" hidden>대화 종료</button></div>
+  </main>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1830 @@
+# 국립순천대학교 실제 데이터 (우선순위 1~3: 건물·시설·부서)
+# 작성: 2026-12-19, 학교 홈페이지에서 직접 옮김. 자료에 없는 칸은 비워 둠(추측으로 채우지 않음).
+# 출처 약어
+#   [지도]   캠퍼스맵 건물 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182  (건물별 층 안내, 대부분 2026-09-02 등록)
+#   [전화]   전화번호안내 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&mi=1214  (부속시설: menuCode=C&mi=1224)
+#   [도서관] 학사안내 > 시설안내 > 도서관 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1506&cntntsId=1348  (페이지 업데이트 2025-03-20)
+#   [보건]   학사안내 > 보건진료실 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1512&cntntsId=1354  (페이지 업데이트 2019-03-28)
+#   [생활관] 학생생활관 > 식당이용방법 https://www.scnu.ac.kr/dorm/cm/cntnts/cntntsView.do?mi=1329&cntntsId=1258
+# 별칭(aliases)은 학교 자료가 아니라 공식 이름에서 괄호·띄어쓰기를 뺀 형태 등으로 붙인 것이다.
+# 건물 사이 도보 시간(near)은 자료에 없어서 넣지 않았다.
+# 영어 이름(nameEn, 2026-12-20): 영문 홈페이지 캠퍼스맵 https://www.scnu.ac.kr/neweng/cm/cntnts/cntntsView.do?mi=7473&cntntsId=4400
+#   와 스쿨·대학 영문 소개(mi=9797~9800, 7674, 7676, 7759), 도서관(mi=7651), 보건(mi=7652) 페이지에서 옮김.
+#   nameEnOfficial: false 는 공식 영어 이름을 찾지 못해 만든 설명형 이름(행정부서 대부분). 학교 확인 필요.
+meta:
+  school: 국립순천대학교
+  default_source: "국립순천대 캠퍼스맵 건물 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (2026-12-19 확인)"
+
+buildings:
+  # A 구역
+  - {id: a1_hq, name: 대학본부, aliases: [본부, 본관], mapCode: A1, zone: A, lat: 34.968203, lng: 127.480783, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a1", nameEn: "University Headquarters"}
+  - {id: a2_pharm, name: 약학대학, aliases: [약대], mapCode: A2, zone: A, lat: 34.968778, lng: 127.480866, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a2", nameEn: "College of Pharmacy"}
+  - {id: a3_natprod, name: 천연물신약연구소, mapCode: A3, zone: A, lat: 34.968799, lng: 127.480573, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a3", nameEn: "Natural Medicine Research Center"}
+  - {id: a4_dorm_annex, name: 학생생활관 부속동, aliases: [생활관 부속동], mapCode: A4, zone: A, lat: 34.967775, lng: 127.480343, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a4", nameEn: "Dormitory Annex"}
+  - {id: a5_jinri, name: 학생생활관 진리관, aliases: [진리관], mapCode: A5, zone: A, lat: 34.967632, lng: 127.481073, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a5", nameEn: "Jilligwan Dormitory"}
+  - {id: a6_changjo, name: 학생생활관 창조관, aliases: [창조관], mapCode: A6, zone: A, lat: 34.967284, lng: 127.479653, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a6", nameEn: "Changjogwan Dormitory"}
+  - {id: a7_dorm_admin, name: 학생생활관 관리동, aliases: [생활관 관리동], mapCode: A7, zone: A, lat: 34.967311, lng: 127.480329, nameEn: "Dormitory Management Office"}
+  - {id: a8_hyangnim, name: 학생생활관 향림관, aliases: [향림관], mapCode: A8, zone: A, lat: 34.967044, lng: 127.481099, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a8", nameEn: "Hyangnimgwan Dormitory"}
+  - {id: a9_cheongun, name: 학생생활관 청운관, aliases: [청운관], mapCode: A9, zone: A, lat: 34.966664, lng: 127.480391, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a9", nameEn: "Cheongungwan Dormitory"}
+  - {id: a10_injae, name: 인재관, mapCode: A10, zone: A, lat: 34.966797, lng: 127.479704, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a10", nameEn: "HR Center"}
+  - {id: a11_supply2, name: 제2중앙공급실, mapCode: A11, zone: A, lat: 34.966831, lng: 127.479472, nameEn: "2nd Central Supply Room"}
+  - {id: a12_ujeong, name: 우정원, mapCode: A12, zone: A, lat: 34.966571, lng: 127.479588, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a12", nameEn: "Wujeongwon"}
+  - {id: a13_ungji, name: 웅지관, mapCode: A13, zone: A, lat: 34.966926, lng: 127.481975, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a13", nameEn: "Ungjigwan"}
+  - {id: a14_south_gate, name: 남문, mapCode: A14, zone: A, lat: 34.966789, lng: 127.481749, nameEn: "South Gate"}
+  - {id: a15_field, name: 운동장, mapCode: A15, zone: A, lat: 34.967747, lng: 127.482313, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a15", nameEn: "Schoolyard"}
+  - {id: a16_staff_tennis, name: 교직원테니스장, mapCode: A16, zone: A, lat: 34.967218, lng: 127.483186, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a16", nameEn: "Faculty Tennis Court"}
+  - {id: a17_gym, name: 체육관, mapCode: A17, zone: A, lat: 34.967622, lng: 127.483687, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a17", nameEn: "Gym"}
+  - {id: a18_gym_annex, name: 체육관 증축동, mapCode: A18, zone: A, lat: 34.967356, lng: 127.483704, nameEn: "Gym Annex", nameEnOfficial: false}
+  - {id: a19_main_gate, name: 정문, mapCode: A19, zone: A, lat: 34.968561, lng: 127.483758, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_a19", nameEn: "Front Gate"}
+  # B 구역
+  - {id: b1_museum, name: 박물관, mapCode: B1, zone: B, lat: 34.969381, lng: 127.482964, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_b1", nameEn: "Museum"}
+  - {id: b2_70th, name: 70주년기념관, aliases: [칠십주년기념관], mapCode: B2, zone: B, lat: 34.969388, lng: 127.482061, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_b2", nameEn: "70th Anniversary Hall"}
+  - {id: b3_life1, name: 생명산업과학 1호관(그린스마트팜스쿨), aliases: [생명산업과학 1호관, 생명산업과학1호관], mapCode: B3, zone: B, lat: 34.970068, lng: 127.482152, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_b3", nameEn: "College of Life Science and Natural Resources Building 1"}
+  - {id: b4_life2, name: 생명산업과학 2호관(그린스마트팜스쿨), aliases: [생명산업과학 2호관, 생명산업과학2호관], mapCode: B4, zone: B, lat: 34.969798, lng: 127.481088, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_b4", nameEn: "College of Life Science and Natural Resources Building 2"}
+  - {id: b5_greenhouse, name: 생명산업과학대학온실, aliases: [생명산업과학대학 온실], mapCode: B5, zone: B, lat: 34.970123, lng: 127.481369, nameEn: "Greenhouse, College of Life Science and Natural Resources"}
+  - {id: b6_supply1, name: 제1중앙공급실, mapCode: B6, zone: B, lat: 34.970247, lng: 127.480809, nameEn: "1st Central Supply Room"}
+  - {id: b7_industry, name: 산학협력관, mapCode: B7, zone: B, lat: 34.970595, lng: 127.482984, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_b7", nameEn: "Industry-Academic Cooperation Building", nameEnOfficial: false}
+  # C 구역
+  - {id: c1_library, name: 도서관, aliases: [중앙도서관], mapCode: C1, zone: C, lat: 34.969651, lng: 127.479417, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_c1", nameEn: "Library", phone: "061-750-5020", note: "이 번호는 대출·반납·이용자 담당이에요. 열람실 061-750-5014.", phoneSource: "전화: 전화번호안내 도서관 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=116&mi=1224 (2026-12-20 수집)"}
+  - {id: c2_eco_agri, name: 친환경농업센터, mapCode: C2, zone: C, lat: 34.970485, lng: 127.480055, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_c2", nameEn: "Eco-Friendly Agriculture Center"}
+  - {id: c3_lab, name: 공동실험실습관, mapCode: C3, zone: C, lat: 34.970618, lng: 127.479426, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_c3", nameEn: "Center for Research Facilities", phone: "061-750-5412", note: "시설·운영 담당 번호예요. 실험기자재·견학 061-750-5413.", phoneSource: "전화: 전화번호안내 공동실험실습관 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=122&mi=1224 (2026-12-20 수집)"}
+  - {id: c4_eco_material, name: 환경친화형물질공장 기술혁신센터, mapCode: C4, zone: C, lat: 34.970729, lng: 127.479719, nameEn: "Eco-Friendly Material Factory - Technology and Innovation Center"}
+  - {id: c5_daycare, name: 국립순천대학교 어린이집, aliases: [어린이집], mapCode: C5, zone: C, lat: 34.971011, lng: 127.479414, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_c5", nameEn: "SCNU Daycare Center"}
+  - {id: c6_north_gate, name: 북문, mapCode: C6, zone: C, lat: 34.971091, lng: 127.479075, nameEn: "North Gate"}
+  # D 구역
+  - {id: d1_startup, name: 창업보육센터, mapCode: D1, zone: D, lat: 34.970767, lng: 127.478819, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_d1", nameEn: "Start-up Support Center"}
+  - {id: d2_eng1, name: 공학 1호관(우주항공첨단소재스쿨), aliases: [공학 1호관, 공학1호관, 공대 1호관, 공대1호관], mapCode: D2, zone: D, lat: 34.970783, lng: 127.477995, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_d2", nameEn: "College of Engineering Building 1"}
+  - {id: d3_eng2, name: 공학 2호관(우주항공첨단소재스쿨), aliases: [공학 2호관, 공학2호관, 공대 2호관, 공대2호관], mapCode: D3, zone: D, lat: 34.969791, lng: 127.477354, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_d3", nameEn: "College of Engineering Building 2"}
+  - {id: d4_eng3, name: 공학 3호관(우주항공첨단소재스쿨), aliases: [공학 3호관, 공학3호관, 공대 3호관, 공대3호관], mapCode: D4, zone: D, lat: 34.970091, lng: 127.476414, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_d4", nameEn: "College of Engineering Building 3"}
+  - {id: d5_rotc, name: 학군단, mapCode: D5, zone: D, lat: 34.970561, lng: 127.477201, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_d5", nameEn: "ROTC building"}
+  # E 구역
+  - {id: e1_student_union, name: 학생회관, aliases: [학관], mapCode: E1, zone: E, lat: 34.969028, lng: 127.479704, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e1", nameEn: "Student Union"}
+  - {id: e2_basic_edu, name: 기초교육관, mapCode: E2, zone: E, lat: 34.968032, lng: 127.479201, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e2", nameEn: "Basic Education Center"}
+  - {id: e3_edu1, name: 사범대학1호관, aliases: [사범대학 1호관, 사범대 1호관], mapCode: E3, zone: E, lat: 34.969207, lng: 127.478407, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e3", nameEn: "College of Education Building 1"}
+  - {id: e4_edu2, name: 사범대학2호관, aliases: [사범대학 2호관, 사범대 2호관], mapCode: E4, zone: E, lat: 34.969589, lng: 127.478579, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e4", nameEn: "College of Education Building 2"}
+  - {id: e5_edu3, name: 사범대학3호관, aliases: [사범대학 3호관, 사범대 3호관], mapCode: E5, zone: E, lat: 34.968324, lng: 127.478249, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e5", nameEn: "College of Education Building 3"}
+  - {id: e6_future, name: 미래창조관, mapCode: E6, zone: E, lat: 34.967125, lng: 127.478801, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e6", nameEn: "Future Creation Center"}
+  - {id: e7_social, name: 사회과학관(애니메이션문화콘텐츠스쿨), aliases: [사회과학관], mapCode: E7, zone: E, lat: 34.967422, lng: 127.477729, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e7", nameEn: "College of Social Sciences"}
+  - {id: e8_humanities, name: 인문예술관(애니메이션문화콘텐츠스쿨), aliases: [인문예술관], mapCode: E8, zone: E, lat: 34.968592, lng: 127.477106, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_e8", nameEn: "College of Humanities and Arts"}
+  # F 구역
+  - {id: f1_convention, name: 국제문화컨벤션관, aliases: [컨벤션관], mapCode: F1, zone: F, lat: 34.966412, lng: 127.484131, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_f1", nameEn: "International Culture Convention Center"}
+  - {id: f2_lifelong, name: 평생교육원, mapCode: F2, zone: F, lat: 34.966454, lng: 127.483696, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_f2", nameEn: "Lifelong Education Center", phone: "061-750-5701", note: "행정실 번호예요. 평생교육과정 운영 061-750-5710.", phoneSource: "전화: 전화번호안내 평생교육스쿨 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=109&mi=1223 (2026-12-20 수집)"}
+  - {id: f3_student_tennis, name: 학생테니스장, mapCode: F3, zone: F, lat: 34.966134, lng: 127.483306, vrUrl: "https://vr.scnu.ac.kr/360vr/tour.html?startscene=scene_f3", nameEn: "Student Tennis Court"}
+  - {id: f4_housing, name: 연립관사, mapCode: F4, zone: F, lat: 34.965621, lng: 127.483273, nameEn: "Official Residence"}
+
+# 여러 건물을 묶어 부르는 이름. building = 대표 건물(안내·길찾기 기준). 2026-12-20 추가
+areas:
+  - id: area_dorm
+    name: 학생생활관
+    nameEn: "Students' Living Hall"
+    aliases: [생활관, 기숙사, 학생 생활관]
+    members: [a4_dorm_annex, a5_jinri, a6_changjo, a7_dorm_admin, a8_hyangnim, a9_cheongun]
+    building: a7_dorm_admin
+    office: dorm_office   # 담당 사무실(전화·위치 안내)
+    source: "캠퍼스맵 건물 이름이 '학생생활관 ~'인 A4~A9 / 행정실 위치: 캠퍼스맵 학생생활관 관리동 상세 (2026-12-20 확인)"
+
+facilities:
+# type: 시설 종류. schema.org 클래스(없으면 scnu:) 중 가장 구체적인 것 하나만, 이름으로 종류가 분명한 것만 적는다.
+#       상위 클래스(예: Restaurant ⊑ FoodEstablishment)는 ontology/campus/owl.py 의 FACILITY_TYPES 에 있고, 소속은 추론기가 만든다.
+  # --- 학생회관 ---
+  - id: student_cafeteria
+    name: 학생식당
+    type: schema:Restaurant
+    aliases: [학식, 읻터, 읻터식당]
+    building: e1_student_union
+    floor: 1
+    nameEn: "Student Cafeteria (Itteo)"
+    nameEnOfficial: false
+    phone: "061-750-3063"   # 학생지원과 교내식당 담당 (식당 문의처로 공지됨)
+    hoursNote: "중식 11:30~13:30이에요. 공지에 요일 표기는 없어요."
+    note: "식당 이름은 '읻터'예요. 방학 중(2026년 12월 21일~2027년 2월 26일)에는 3층 향림마루와 통합해 여기서 운영해요."
+    source: "이름: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281225293 (2024-07-24) / 시간: 2024-2학기 재개관 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281231098 / 방학 통합 운영: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281328687 / 천원의 아침밥: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281318781 (2026-12-20 확인)"
+  - id: breakfast_1000
+    name: 천원의 아침밥
+    type: scnu:MealProgram
+    aliases: [천원 아침밥, 천원아침밥, 천원의 아침, 아침밥]
+    building: e1_student_union
+    floor: 1
+    servedAt: student_cafeteria   # 학생식당(읻터)에서 제공
+    nameEn: "1,000-won Breakfast"
+    nameEnOfficial: false
+    phone: "061-750-3063"   # 학생식당과 같은 교내식당 담당
+    hoursNote: "학기 중 08:00~08:50이에요. 공지에 요일 표기는 없어요."
+    price: "학생 1,000원"
+    closures:
+      - {start: "2026-12-21", end: "2027-02-26", note: "방학 중에는 운영하지 않음"}
+    source: "공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281318781 / 방학 운영: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281328687 (2026-12-20 확인)"
+  - {id: student_store, name: 학생백화점, type: schema:ConvenienceStore, building: e1_student_union, floor: 1, nameEn: "Student Store", nameEnOfficial: false}
+  - id: health_clinic
+    name: 보건진료실
+    type: schema:MedicalClinic
+    nameEn: "Health Care Center"
+    aliases: [보건실]
+    building: e1_student_union
+    floor: 1
+    hours:
+      - {days: [mon, tue, wed, thu, fri], open: "09:00", close: "18:00"}
+    note: 토요일은 쉬어요. 문의 061-750-3056
+    # 위치는 [지도](2026) 기준. [보건](2019 업데이트)에는 "학생생활관 2층"으로 적혀 있어 현장 확인 필요.
+    # 캠퍼스맵 학생생활관 관리동(A7) 상세에도 '보건소'가 있음 (층 없음). 2026-12-20 확인.
+    conflict:
+      - {building: a7_dorm_admin, floor: 2, source: "학사안내 보건진료실 '진료실위치 학생생활관 2층' (2019-03-28 업데이트)"}
+      - {building: a7_dorm_admin, source: "캠퍼스맵 학생생활관 관리동 상세 '보건소' (2026-09-02 등록)"}
+    source: "위치: 캠퍼스맵 학생회관 상세 / 시간: 학사안내 보건진료실 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1512&cntntsId=1354 (2019-03-28 업데이트, 2026-12-19 확인)"
+  - {id: job_counsel_room, name: 취업상담실, type: scnu:CounselingService, building: e1_student_union, floor: 1}
+  - {id: student_lounge, name: 학생휴게실, type: scnu:Lounge, building: e1_student_union, floor: 2}
+  - {id: culture_hall, name: 문화강당, type: schema:EventVenue, building: e1_student_union, floor: 2}
+  - {id: barber, name: 이발소, type: schema:HairSalon, building: e1_student_union, floor: 2}
+  - id: staff_cafeteria_hyangnim
+    name: 교직원식당(향림마루)
+    type: schema:Restaurant
+    aliases: [향림마루]
+    building: e1_student_union
+    floor: 3
+    nameEn: "Faculty Cafeteria (Hyangnim Maru)"
+    nameEnOfficial: false
+    phone: "061-750-3063"
+    hoursNote: "중식 11:50~13:20, 한식뷔페예요. 공지에 요일 표기는 없어요."
+    closures:
+      - {start: "2026-12-21", end: "2027-02-26", note: "방학 중 1층 학생식당 읻터와 통합 운영"}
+    source: "시간: 2024-2학기 재개관 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281231098 / 방학 통합 운영: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281328687 (2026-12-20 확인)"
+  - {id: student_counsel_room, name: 학생상담실, type: scnu:CounselingService, building: e1_student_union, floor: 3}
+  # --- 도서관 ---
+  - id: lib_collection
+    name: 도서관 자료실
+    type: scnu:LibraryService
+    nameEn: "Reference Room"
+    aliases: [자료실, 단행본자료실]
+    building: c1_library
+    floor: 1
+    hours:
+      - {days: [mon, tue, thu, fri], open: "09:00", close: "20:00"}
+      - {days: [wed], open: "09:00", close: "18:00"}
+    note: 학기 중 기준이에요. 방학 중에는 평일 09:00~18:00, 토·일요일과 법정공휴일은 휴관해요. 단행본자료실은 1~3층에 있어요.
+    source: "시간: 학사안내 시설안내 도서관 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1506&cntntsId=1348 (2025-03-20 업데이트) / 층: 캠퍼스맵 도서관 상세 (2026-12-19 확인)"
+  - id: lib_reading_general
+    name: 일반열람실
+    type: scnu:StudySpace
+    nameEn: "General Reading Room"
+    aliases: [열람실, 도서관 열람실]
+    building: c1_library
+    floor: 2
+    hours:
+      - {days: [mon, tue, wed, thu, fri, sat, sun], open: "06:00", close: "23:59"}
+    note: 실제로는 자정(24:00)까지 운영하고 학기·방학 모두 같아요. 자료관 201호·202호·401호이고, 402호는 지역민도 이용할 수 있어요.
+    source: "학사안내 시설안내 도서관 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1506&cntntsId=1348 (2025-03-20 업데이트, 2026-12-19 확인)"
+  - id: lib_media_lounge
+    name: 미디어라운지
+    type: scnu:LibraryService
+    nameEn: "Media Lounge"
+    building: c1_library
+    hours:
+      - {days: [mon, tue, wed, thu, fri], open: "09:00", close: "18:00"}
+    note: 문의 061-750-5018
+    source: "학사안내 시설안내 도서관 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1506&cntntsId=1348 (2025-03-20 업데이트, 2026-12-19 확인)"
+  - {id: lib_free_reading, name: 자유열람실, type: scnu:StudySpace, building: c1_library, floor: 1, note: "1층 102~104호이고 2~4층에도 있어요.", nameEn: "Free Reading Room"}
+  - {id: lib_loan_desk, name: 대출/반납실, type: scnu:LibraryService, aliases: [대출반납실], building: c1_library, floor: 1}
+  - {id: lib_e_info, name: 전자정보실, type: scnu:LibraryService, building: c1_library, floor: 1, nameEn: "Electronic Information Room"}
+  - {id: lib_copy, name: 도서관 복사실, type: scnu:PrintingService, aliases: [복사실], building: c1_library, floor: 2, nameEn: "Library Copy Room", nameEnOfficial: false}
+  - {id: lib_group_study, name: 그룹스터디실, type: scnu:StudySpace, building: c1_library, floor: 3, nameEn: "Group Study Room"}
+  - {id: lib_newspaper, name: 신문실, type: scnu:LibraryService, building: c1_library, floor: 3}
+  - {id: lib_cafe, name: 카페 그라지에, type: schema:CafeOrCoffeeShop, aliases: [그라지에, 도서관 카페], building: c1_library, floor: 3, nameEn: "Cafe Grazie", nameEnOfficial: false}
+  # --- 학생생활관 ---
+  - id: dorm_cafeteria
+    name: 학생생활관 식당
+    type: schema:Restaurant
+    aliases: [생활관 식당, 기숙사 식당]
+    # 건물: 캠퍼스맵에는 부속동·진리관·관리동 세 곳에 '식당'이 적혀 있어 어느 곳인지 자료로 확정 못 함. 우선 부속동으로 둠(확인 필요).
+    building: a4_dorm_annex
+    hours:
+      - {days: [mon, tue, wed, thu, fri], open: "07:30", close: "08:50"}
+      - {days: [mon, tue, wed, thu, fri], open: "11:30", close: "13:30"}
+      - {days: [mon, tue, wed, thu, fri], open: "17:30", close: "18:50"}
+      - {days: [sat, sun], open: "08:00", close: "09:00"}
+      - {days: [sat, sun], open: "12:00", close: "13:00"}
+      - {days: [sat, sun], open: "17:30", close: "18:30"}
+    note: 공휴일은 주말 시간과 같아요. 학생증을 식수체크기에 인식하고 들어가요. 특별개관(방학) 때는 평일 시간이 바뀔 수 있어요.
+    closures:
+      - {start: "2026-12-19", note: "생활관 직영식당 운영 종료"}   # 학생생활관 홈페이지 https://www.scnu.ac.kr/dorm/main.do '26.12.18.(금) 석식~ 미운영' (2026-12-20 확인)
+    source: "학생생활관 식당이용방법 https://www.scnu.ac.kr/dorm/cm/cntnts/cntntsView.do?mi=1329&cntntsId=1258 (2026-12-19 확인)"
+  - {id: dorm_annex_store, name: 생활관 부속동 편의점, type: schema:ConvenienceStore, building: a4_dorm_annex}
+  - {id: dorm_annex_fastfood, name: 생활관 부속동 패스트푸드, type: schema:FastFoodRestaurant, building: a4_dorm_annex}
+  - {id: dorm_annex_fitness, name: 생활관 부속동 체력단련실, type: schema:ExerciseGym, building: a4_dorm_annex}
+  - {id: jinri_store, name: 진리관 편의점, type: schema:ConvenienceStore, building: a5_jinri}
+  - {id: jinri_burger, name: 진리관 햄버거 전문점, type: schema:FastFoodRestaurant, building: a5_jinri}
+  # --- 70주년기념관 ---
+  - {id: b2_nh_bank, name: 70주년기념관 농협은행, type: schema:BankOrCreditUnion, building: b2_70th, floor: -1, nameEn: "NongHyup Bank (70th Anniversary Hall)", nameEnOfficial: false}
+  - id: b2_store
+    name: 겁나큰점빵
+    type: schema:ConvenienceStore
+    building: f1_convention
+    floor: 1
+    note: "2023년에 70주년기념관 지하에서 국제문화컨벤션관 1층 로비로 옮겼어요. 지금 운영 여부는 확인이 필요해요."
+    source: "이전: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281169398 (2023-06-12), 재개장: 공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281192460 (2023-12-20) (2026-12-20 확인)"
+  - {id: b2_fitness, name: 70주년기념관 체력단련실, type: schema:ExerciseGym, building: b2_70th, floor: -1}
+  - {id: useok_hall, name: 우석홀, type: schema:EventVenue, building: b2_70th, floor: 1}
+  - {id: b2_staff_cafeteria, name: 70주년기념관 교직원식당, type: schema:Restaurant, building: b2_70th, floor: 3}
+  # --- 국제문화컨벤션관 ---
+  - {id: f1_nh_bank, name: 컨벤션관 농협은행, type: schema:BankOrCreditUnion, building: f1_convention, floor: 1, nameEn: "NongHyup Bank (Convention Center)", nameEnOfficial: false}
+  - {id: f1_localfood, name: 농협 로컬푸드, type: schema:GroceryStore, building: f1_convention, floor: 1}
+  - {id: f1_theater, name: 소극장, type: schema:EventVenue, building: f1_convention, floor: 1}
+  - {id: f1_beommin_hall, name: 범민홀, type: schema:EventVenue, building: f1_convention, floor: 1}
+  - id: e1_student_support_room
+    name: 학생지원실
+    type: scnu:PrintingService
+    aliases: [유료 출력, 출력실]
+    building: e1_student_union
+    floor: 1
+    phone: "061-750-3068"
+    hours:
+      - {days: [mon, tue, wed, thu, fri], open: "09:00", close: "18:00"}
+    note: "재학생 대상이에요. 문서 출력·복사(유료), 학사 증명서 발급, 인터넷 검색을 할 수 있어요. 주말·공휴일은 쉬어요."
+    source: "공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281262913 (포스터 이미지, 2026-12-20 확인)"
+  # --- 체육관 증축동 ---
+  - id: fitness_center
+    name: 휘트니스 센터
+    type: schema:ExerciseGym
+    aliases: [휘트니스센터, 헬스장, 체육관 헬스장]
+    building: a18_gym_annex
+    floor: 2
+    phone: "061-750-3067"
+    hours:
+      - {days: [mon, tue, wed, thu, fri], open: "14:00", close: "21:30"}
+    note: "교직원·재학생만 이용해요(휴학생·외부인 불가). 주말·공휴일 휴무. 일일권 3,000원, 주간권 10,000원, 월 회원권 재학생 25,000원(포털 온라인 신청)."
+    source: "공지 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281291629 (2026-12-20 확인)"
+  # --- 기타 ---
+  - {id: e2_bookstore, name: 구내서점, type: schema:BookStore, aliases: [서점], building: e2_basic_edu, floor: 1, nameEn: "Campus Bookstore", nameEnOfficial: false}
+  - {id: e2_pc_lab, name: 기초교육관 컴퓨터실습실, type: scnu:ComputerLab, building: e2_basic_edu, floor: 1}
+  - {id: e8_shop, name: 인문예술관 매점, type: schema:ConvenienceStore, building: e8_humanities, floor: 3}
+  - {id: indoor_golf, name: 실내골프연습장, type: schema:GolfCourse, building: a17_gym, floor: 1}
+  - {id: museum_exhibit, name: 박물관 전시실, type: scnu:ExhibitionSpace, building: b1_museum, floor: 2}
+  - {id: paru_hall, name: 파루홀, type: schema:EventVenue, building: b7_industry, floor: 1}
+
+departments:
+# partOf: 상위 조직(전화번호안내의 소속 구조, 예: 총무과 partOf 사무국). partOf 는 이행적이라 하위의 하위도 추론된다.
+  - id: academic_affairs
+    name: 교무학사과
+    partOf: office_academic_dean
+    nameEn: "Academic Affairs Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: [학사과]
+    building: a1_hq
+    floor: 2
+    phone: "061-750-3033"
+    note: 이 번호는 학적·휴학·복학·제증명 담당이에요. 수강신청 061-750-3032, 졸업 061-750-3035, 성적·계절학기 061-750-3036.
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 교무처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=2&mi=1214 (2026-12-19 확인)"
+  - id: academic_office_5f
+    name: 교무과
+    nameEn: "Academic Affairs Division Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 5
+    # 캠퍼스맵 대학본부 5층에 '교무과'가 따로 적혀 있으나 전화번호안내에는 교무학사과만 있음. 확인 필요.
+  - id: student_support
+    name: 학생지원과
+    partOf: office_student_dean
+    nameEn: "Student Support Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: [학생과, 장학]
+    building: a1_hq
+    floor: 2
+    phone: "061-750-3050"
+    note: 교내장학금 061-750-3061, 국가장학금·학자금대출·학생증 061-750-3062, 통학버스 061-750-3054, 교내식당 061-750-3063.
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 학생처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=88&mi=1214 (2026-12-19 확인)"
+  - id: disability_center
+    name: 장애학생지원센터
+    partOf: office_student_dean
+    nameEn: "Disability Student Support Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 2
+    phone: "061-750-3066"
+    note: 학생지원과 안에 있어요.
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 학생처 (2026-12-19 확인)"
+  - id: counseling_center
+    name: 학생상담센터
+    partOf: office_student_dean
+    nameEn: "Student Counseling Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: [상담센터]
+    building: e2_basic_edu
+    floor: 4
+    phone: "061-750-3174"
+    note: 심리상담 061-750-3175.
+    source: "위치: 캠퍼스맵 기초교육관 상세 / 전화: 전화번호안내 학생처 (2026-12-19 확인)"
+  - id: admissions
+    name: 입학지원과
+    nameEn: "Admissions Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: [입학처]
+    building: a1_hq
+    floor: 6
+    phone: "061-750-5510"
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 입학처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=96&mi=1214 (2026-12-19 확인)"
+  - id: international_center
+    name: 국제교류교육본부
+    nameEn: "Office of International Affairs and Education"
+    building: a1_hq
+    floor: 3
+    # 전화번호안내에는 '국제처'(정주지원팀 061-750-3141 등)로 나오는데, 캠퍼스맵의 국제교류교육본부와 같은 곳인지 자료로 확인 못 해 번호를 넣지 않음.
+  - id: general_affairs
+    name: 총무과
+    partOf: admin_bureau
+    nameEn: "General Affairs Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 3
+    phone: "061-750-3080"
+    note: 주차관리·70주년기념관 대관 061-750-3999.
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 사무국 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=3&mi=1214 (2026-12-19 확인)"
+  - id: finance
+    name: 재무과
+    partOf: admin_bureau
+    nameEn: "Finance Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 3
+    phone: "061-750-3090"
+    note: 등록금 문의 061-750-3096.
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 사무국 (2026-12-19 확인)"
+  - id: facilities_dept
+    name: 시설과
+    partOf: admin_bureau
+    nameEn: "Facilities Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 3
+    phone: "061-750-3100"
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 사무국 (2026-12-19 확인)"
+  - id: parking_office
+    name: 주차관리실
+    partOf: general_affairs
+    nameEn: "Parking Management Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 3
+    phone: "061-750-3999"
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 사무국 총무과 '주차관리' 담당 (2026-12-19 확인)"
+  - id: planning
+    name: 기획조정과
+    partOf: office_planning_dean
+    nameEn: "Planning and Coordination Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 5
+    phone: "061-750-3180"
+    source: "위치: 캠퍼스맵 대학본부 상세 / 전화: 전화번호안내 기획처 (2026-12-19 확인)"
+  - {id: graduate_school, name: 대학원, building: a1_hq, floor: 5, nameEn: "General Graduate School"}
+  - {id: graduate_office, name: 대학원 행정실, building: e7_social, floor: 1, nameEn: "Graduate School Administration Office", nameEnOfficial: false}
+  - {id: human_rights, name: 인권센터, building: a1_hq, floor: 6, nameEn: "Human Rights Center", nameEnOfficial: false}
+  - id: it_center
+    name: 정보전산원
+    nameEn: "Information & Computing Center"
+    aliases: [전산원, AS센터]
+    building: a1_hq
+    floor: 7
+    phone: "061-750-5051"
+    note: 학내 컴퓨터·프린터·강의실 장비 061-750-5056, 웹메일 061-750-5053.
+    source: "위치: 캠퍼스맵 대학본부 상세(7층 정보기획실·AS센터, 8층 원장실) / 전화: 전화번호안내 부속시설 정보전산원 (2026-12-19 확인)"
+  - id: library_office
+    name: 학술정보과
+    nameEn: "Academic Information Support Team"
+    building: c1_library
+    floor: 1
+    phone: "061-750-5010"
+    note: 대출·반납 061-750-5020, 열람실 관리 061-750-5014.
+    source: "위치: 캠퍼스맵 도서관 상세 / 전화: 전화번호안내 부속시설 도서관 (2026-12-19 확인)"
+  - id: dorm_office
+    name: 학생생활관 행정실
+    nameEn: "Dormitory Administration Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: [생활관 행정실, 기숙사 행정실]
+    building: a7_dorm_admin
+    phone: "061-750-5062"
+    source: "위치: 캠퍼스맵 학생생활관 관리동 상세 / 전화: 전화번호안내 부속시설 학생생활관, 주말·야간 번호는 학생생활관 홈페이지 하단 (2026-12-19 확인)"
+  - id: career_center
+    name: 대학일자리플러스센터
+    nameEn: "University Job Plus Center (Career Center)"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: [대학일자리센터, 인재개발본부]
+    building: b7_industry
+    floor: 2
+    phone: "061-750-5551"
+    source: "위치: 캠퍼스맵 산학협력관 상세(대학일자리센터/인재개발본부) / 전화: 전화번호안내 부속시설 대학일자리플러스센터 행정실장 (2026-12-19 확인)"
+  - {id: industry_coop, name: 산학협력과, building: b7_industry, floor: 3, nameEn: "Industry-Academic Cooperation Office", nameEnOfficial: false}
+  - {id: edu_innovation, name: 교육혁신본부, building: e2_basic_edu, floor: 2, nameEn: "Office of Educational Innovation", nameEnOfficial: false}
+  - id: museum_office
+    name: 박물관 사무실
+    nameEn: "Museum Office"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: b1_museum
+    floor: 3
+    phone: "061-750-5040"
+    note: "행정 061-750-5551, 서무·회계 061-750-5041, 전시 061-750-5043."
+    source: "위치: 캠퍼스맵 박물관 상세(3층 관장실·학예연구실) / 전화: 전화번호안내 부속시설 박물관 (2026-12-19 확인)"
+
+  # ── 전화번호안내에만 있던 부서 44곳 중 새로 만든 것 (2026-12-20 추가) ──
+  # 위치는 캠퍼스맵에 이름이 그대로 나온 곳만 넣음. 없으면 building 을 비움(추측 금지).
+  # 도서관·박물관·공동실험실습관·평생교육원·총장실은 기존 항목에 전화를 붙임.
+  - id: office_academic_dean
+    name: 교무처
+    nameEn: "Office of Academic Affairs"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 4
+    phone: "061-750-3006"
+    note: "대학본부 4층은 교무처장실이에요. 수업·학적 같은 실무는 2층 교무학사과에서 해요."
+    source: "위치: 캠퍼스맵 대학본부 4층 '교무처장실' / 전화: 전화번호안내 교무처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=2&mi=1214 (2026-12-20 수집)"
+  - id: office_student_dean
+    name: 학생처
+    nameEn: "Office of Student Affairs"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 4
+    phone: "061-750-3007"
+    note: "대학본부 4층은 학생처장실이에요. 장학·학생증 같은 실무는 2층 학생지원과에서 해요."
+    source: "위치: 캠퍼스맵 대학본부 4층 '학생처장실' / 전화: 전화번호안내 학생처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=88&mi=1214 (2026-12-20 수집)"
+  - id: office_planning_dean
+    name: 기획처
+    nameEn: "Office of Planning"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 4
+    phone: "061-750-3008"
+    note: "대학본부 4층은 기획처장실이에요. 실무는 5층 기획조정과(061-750-3180)에서 해요."
+    source: "위치: 캠퍼스맵 대학본부 4층 '기획처장실' / 전화: 전화번호안내 기획처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=89&mi=1214 (2026-12-20 수집)"
+  - id: ir_center
+    name: IR센터
+    partOf: office_planning_dean
+    nameEn: "Institutional Research Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["아이알센터"]
+    phone: "061-750-6231"
+    note: "대학정보공시·고등교육통계 061-750-6232. 기획처 소속이에요."
+    source: "전화: 전화번호안내 기획처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=89&mi=1214 (2026-12-20 수집)"
+  - id: glocal_strategy_center
+    name: 글로벌지역혁신전략연구센터
+    partOf: office_planning_dean
+    nameEn: "Global Regional Innovation Strategy Research Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-6290"
+    note: "기획처 소속이에요."
+    source: "전화: 전화번호안내 기획처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=89&mi=1214 (2026-12-20 수집)"
+  - id: jeonnam_edu_liaison
+    name: 전라남도 교육협력관실
+    nameEn: "Jeollanam-do Office of Education Liaison"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["전남 교육협력관실"]
+    phone: "061-750-5520"
+    note: "입학처 소속이에요. 고교학점제·진로진학 프로그램 지원 061-750-5521."
+    source: "전화: 전화번호안내 입학처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=96&mi=1214 (2026-12-20 수집)"
+  - id: gwangju_edu_liaison
+    name: 광주광역시 교육협력관실
+    nameEn: "Gwangju Office of Education Liaison"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["광주 교육협력관실"]
+    phone: "061-750-5525"
+    note: "입학처 소속이에요. 고교학점제·초중등교육 연계 061-750-5526."
+    source: "전화: 전화번호안내 입학처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=96&mi=1214 (2026-12-20 수집)"
+  - id: intl_affairs
+    name: 국제처
+    nameEn: "Office of International Affairs"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-3931"
+    note: "국제협력실장 번호예요. 유학생 유치·입학 061-750-3147, 비자·국제화교육 061-750-3932, 한국어학당 061-750-3143."
+    source: "전화: 전화번호안내 국제처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=120&mi=1214 (2026-12-20 수집)"
+  - id: intl_settlement
+    name: 국제처 정주지원팀
+    partOf: intl_affairs
+    nameEn: "International Settlement Support Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["정주지원팀"]
+    phone: "061-750-3141"
+    note: "비자·글로벌 전공체험 061-750-3932, 정주지원 프로그램 061-750-3145."
+    source: "전화: 전화번호안내 국제처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=120&mi=1214 (2026-12-20 수집)"
+  - id: global_talent_hub
+    name: 글로벌 인재 허브센터
+    partOf: intl_settlement
+    nameEn: "Global Talent Hub Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["글로벌인재허브센터"]
+    phone: "061-750-3939"
+    note: "국제처 정주지원팀 소속이에요. 외국인 계절근로자 광역 지원센터 061-750-3929."
+    source: "전화: 전화번호안내 국제처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=120&mi=1214 (2026-12-20 수집)"
+  - id: intl_recruit
+    name: 국제처 유치·교류팀
+    partOf: intl_affairs
+    nameEn: "International Recruitment and Exchange Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["유치교류팀", "유치·교류팀"]
+    phone: "061-750-3144"
+    note: "외국인 유학생 유치·대학원 입학·GKS 061-750-3147, 학부 입학·교환학생 061-750-3142, 유학생 상담 061-750-3933."
+    source: "전화: 전화번호안내 국제처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=120&mi=1214 (2026-12-20 수집)"
+  - id: intl_academic
+    name: 국제처 학사지원팀
+    partOf: intl_affairs
+    nameEn: "International Academic Support Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["한국어학당"]
+    phone: "061-750-3143"
+    note: "한국어학당 운영을 맡아요. TOPIK·교환학생 061-750-3148, 장학 061-750-3146."
+    source: "전화: 전화번호안내 국제처 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=120&mi=1214 (2026-12-20 수집)"
+  - id: admin_bureau
+    name: 사무국
+    nameEn: "General Administration Bureau"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: a1_hq
+    floor: 4
+    phone: "061-750-3009"
+    note: "대학본부 4층은 사무국장실이에요. 총무과·재무과·시설과는 3층에 있어요."
+    source: "위치: 캠퍼스맵 대학본부 4층 '사무국장실' / 전화: 전화번호안내 사무국 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=3&mi=1214 (2026-12-20 수집)"
+  - id: industry_foundation
+    name: 산학협력단
+    nameEn: "Industry-Academic Cooperation Foundation"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: b7_industry
+    floor: 4
+    phone: "061-750-6111"
+    note: "산학협력관 4층은 산학협력단장실(061-750-3010)이에요. 대표번호는 운영지원팀이에요."
+    source: "위치: 캠퍼스맵 산학협력관 4층 '산학협력단장실' / 전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: research_coop
+    name: 연구산학협력과
+    partOf: industry_foundation
+    nameEn: "Research and Industry Cooperation Division"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-6110"
+    note: "산학협력단 소속이에요."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_ops
+    name: 산학협력단 운영지원팀
+    partOf: industry_foundation
+    nameEn: "IACF Operations Support Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-6111"
+    note: "입주기업·공간 관리 061-750-6138."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_audit
+    name: 산학협력단 연구감사팀
+    partOf: industry_foundation
+    nameEn: "IACF Research Audit Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["연구감사팀"]
+    phone: "061-750-6136"
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_finance
+    name: 산학협력단 재무회계팀
+    partOf: industry_foundation
+    nameEn: "IACF Finance and Accounting Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["재무회계팀"]
+    phone: "061-750-6136"
+    note: "회계·자금 061-750-6118, 물품 061-750-6120."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_rnd
+    name: 산학협력단 R&D기획팀
+    partOf: industry_foundation
+    nameEn: "IACF R&D Planning Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["R&D기획팀", "알앤디기획팀"]
+    phone: "061-750-6147"
+    note: "사업·연구 공고 061-750-6140."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_convergence
+    name: 산학협력단 융합연구진흥팀
+    partOf: industry_foundation
+    nameEn: "IACF Convergence Research Promotion Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["융합연구진흥팀"]
+    phone: "061-750-6112"
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_support1
+    name: 산학협력단 연구지원1팀
+    partOf: industry_foundation
+    nameEn: "IACF Research Support Team 1"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["연구지원1팀"]
+    phone: "061-750-6153"
+    note: "연구원 고용·연구보안 061-750-6124."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_support2
+    name: 산학협력단 연구지원2팀
+    partOf: industry_foundation
+    nameEn: "IACF Research Support Team 2"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["연구지원2팀"]
+    phone: "061-750-6121"
+    note: "연구과제 집행 담당이에요."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_ip
+    name: 성과확산팀(지식재산관리센터)
+    partOf: industry_foundation
+    nameEn: "Technology Commercialization Team (IP Management Center)"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["성과확산팀", "지식재산관리센터"]
+    phone: "061-750-6116"
+    note: "산학협력단 소속이에요. 지식재산권·기술이전 DB 061-750-6128."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_icc
+    name: 기업협업센터(ICC)
+    partOf: industry_foundation
+    nameEn: "Industry Collaboration Center (ICC)"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["기업협업센터", "ICC"]
+    phone: "061-750-6154"
+    note: "산학협력단 소속이에요. 가족회사 가입 061-750-6125."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_fieldwork
+    name: 현장실습지원센터
+    partOf: industry_foundation
+    nameEn: "Field Practice Support Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["현장실습센터"]
+    phone: "061-750-6139"
+    note: "산학협력단 소속이에요."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: iacf_edu
+    name: 산학협력교육센터
+    partOf: industry_foundation
+    nameEn: "Industry-Academic Cooperation Education Center"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-6147"
+    note: "산학협력단 소속이에요."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: tech_holdings
+    name: 기술지주 주식회사
+    partOf: industry_foundation
+    nameEn: "SCNU Technology Holdings"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["기술지주회사"]
+    phone: "061-750-6117"
+    note: "산학협력단 소속이에요. 실험실 창업·교원 창업 지원."
+    source: "전화: 전화번호안내 산학협력단 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=90&mi=1214 (2026-12-20 수집)"
+  - id: ani_suncheon_campus
+    name: 애니메이션문화콘텐츠스쿨 순천캠퍼스
+    nameEn: "Animation & Culture Content School, Suncheon Campus"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-6241"
+    note: "운영 실무·행정 지원 번호예요. 운영 총괄 061-750-6240."
+    source: "전화: 전화번호안내 애니메이션문화콘텐츠스쿨 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=104&mi=1223 (2026-12-20 수집)"
+  - id: grad_adv_materials
+    name: 첨단부품소재공학과
+    nameEn: "Department of Advanced Components and Materials Engineering"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-3558"
+    note: "대학원 학과예요. 학과장 번호예요."
+    source: "전화: 전화번호안내 대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=111&mi=1223 (2026-12-20 수집)"
+  - id: grad_education
+    name: 교육대학원
+    nameEn: "Graduate School of Education"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-3306"
+    note: "입학·교무·학사 담당 번호예요."
+    source: "전화: 전화번호안내 교육대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=112&mi=1223 (2026-12-20 수집)"
+  - id: grad_industry
+    name: 산업대학원
+    nameEn: "Graduate School of Industry"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-3131"
+    note: "교무·기획 담당 번호예요. 학적·회계 061-750-3133, 논문·입시 061-750-3132."
+    source: "전화: 전화번호안내 산업대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=113&mi=1223 (2026-12-20 수집)"
+  - id: grad_business
+    name: 경영행정대학원
+    nameEn: "Graduate School of Business and Public Administration"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-3403"
+    note: "석사과정 행정 안내 번호예요. 최고관리자과정 061-750-3409."
+    source: "전화: 전화번호안내 경영행정대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=114&mi=1223 (2026-12-20 수집)"
+  - id: grad_culture_arts
+    name: 사회문화예술대학원
+    nameEn: "Graduate School of Social, Cultural and Arts Studies"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-5701"
+    note: "행정 총괄 번호예요. 교무·기획 061-750-3131, 학적·회계 061-750-3133, 논문·입시 061-750-3132."
+    source: "전화: 전화번호안내 사회문화예술대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&prntDeptCode=115&mi=1223 (2026-12-20 수집)"
+  - id: lib_support
+    name: 학술정보지원팀
+    nameEn: "Library Information Support Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: c1_library
+    phone: "061-750-5011"
+    note: "도서관 소속이에요. 열람실·시설 061-750-5014."
+    source: "위치: 부서가 도서관 소속(층 정보 없음) / 전화: 전화번호안내 도서관 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=116&mi=1224 (2026-12-20 수집)"
+  - id: lib_operations
+    name: 학술정보운영팀
+    nameEn: "Library Information Services Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    building: c1_library
+    phone: "061-750-5004"
+    note: "도서관 소속이에요. 대출·반납 061-750-5020, 미디어라운지·홈페이지 061-750-5018."
+    source: "위치: 부서가 도서관 소속(층 정보 없음) / 전화: 전화번호안내 도서관 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=116&mi=1224 (2026-12-20 수집)"
+  - id: it_planning
+    name: 정보전산원 정보기획팀
+    partOf: it_center
+    nameEn: "IT Planning Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["정보기획팀", "정보기획실"]
+    building: a1_hq
+    floor: 7
+    phone: "061-750-5151"
+    note: "홈페이지 운영 061-750-5158, 포털·통합메시지 061-750-5159."
+    source: "위치: 캠퍼스맵 대학본부 7층 '정보전산원 정보기획실' / 전화: 전화번호안내 정보전산원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=117&mi=1224 (2026-12-20 수집)"
+  - id: it_dev
+    name: 정보전산원 연구개발팀
+    partOf: it_center
+    nameEn: "IT Development Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["연구개발실"]
+    building: a1_hq
+    floor: 8
+    phone: "061-750-5156"
+    note: "향림통 시스템·수강 061-750-5155."
+    source: "위치: 캠퍼스맵 대학본부 8층 '정보전산원 연구개발실' / 전화: 전화번호안내 정보전산원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=117&mi=1224 (2026-12-20 수집)"
+  - id: it_infra
+    name: 정보전산원 정보인프라팀
+    partOf: it_center
+    nameEn: "IT Infrastructure Team"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["정보인프라팀"]
+    building: a1_hq
+    floor: 7
+    phone: "061-750-5055"
+    note: "학내 컴퓨터·프린터·강의실·전화 061-750-5056, 네트워크·웹메일 061-750-5053, 통합로그인(SSO)·소프트웨어 라이선스 061-750-5052."
+    source: "위치: 캠퍼스맵 대학본부 7층 '정보인프라실' / 전화: 전화번호안내 정보전산원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=117&mi=1224 (2026-12-20 수집)"
+  - id: press
+    name: 언론사
+    nameEn: "University Press and Broadcasting"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    aliases: ["학교 방송국"]
+    building: e1_student_union
+    floor: 3
+    phone: "061-750-3190"
+    note: "학생회관 3층은 언론사 사무실, 2층은 방송국이에요."
+    source: "위치: 캠퍼스맵 학생회관 2층 '언론사 방송국'·3층 '언론사 사무실' / 전화: 전화번호안내 언론사 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=121&mi=1224 (2026-12-20 수집)"
+  - id: agri_edu_institute
+    name: 농업과학교육원
+    nameEn: "Institute of Agricultural Science Education"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    phone: "061-750-6161"
+    note: "일반 서무·회의실·강의실 번호예요. 행정실장 061-750-3201, 농업경영자과정 061-750-6163."
+    source: "전화: 전화번호안내 농업과학교육원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=C&prntDeptCode=123&mi=1224 (2026-12-20 수집)"
+
+# ── 학사 조직 (AcademicUnit) ── 2026-12-20 추가
+# 출처: 홈페이지 스쿨(대학)/대학원 메뉴 https://www.scnu.ac.kr/SCNU/main.do 의 스쿨·대학 소개(2026-12-20 확인),
+#       전화는 각 학과 홈페이지 하단 대표전화, 사무실 위치는 캠퍼스맵 건물 상세.
+# officeMatch: exact=캠퍼스맵에 같은 이름, old=캠퍼스맵이 '~학과' 등 옛 이름, guess=이름이 달라 추정(현장 확인 필요).
+# 사무실을 못 찾은 곳은 building·floor 를 비움. 캠퍼스맵의 옛 이름은 aliases 에 넣음.
+academic_units:
+  - id: u_gsf
+    name: 그린스마트팜스쿨
+    nameEn: "School of Green Smart Farm"
+    unitType: school
+    aliases: [그린스마트팜, 생명산업과학대학]
+    homepage: "https://www.scnu.ac.kr/gsf/main.do"
+    building: b4_life2
+    floor: 2
+    phone: "061-750-3201"
+    note: "행정실(지도 표기: 생명산업과학대학 행정실)이에요. 교무·학사 061-750-3204, 학장실 061-750-3200."
+    officeSource: "위치: 캠퍼스맵 건물 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 B4 2층 / 전화: 전화번호안내 스쿨(대학)/대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&mi=1223 (자동 수집 tools/crawl_scnu.py, 2026-12-20)"
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_aniculture
+    name: 애니메이션문화콘텐츠스쿨
+    nameEn: "School of Animation and Culture Contents"
+    unitType: school
+    aliases: [애니메이션문화콘텐츠, 문콘스쿨, 사회과학대학, 인문예술대학]
+    homepage: "https://www.scnu.ac.kr/aniculture/main.do"
+    phone: "061-750-3402"
+    note: "행정실이 두 곳이에요. 사회과학 분야는 사회과학관 1층, 인문예술 분야는 인문예술관 2층. 교무·학사 061-750-3605."
+    officeSource: "위치: 캠퍼스맵 건물 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 E7 1층·E8 2층 / 전화: 전화번호안내 스쿨(대학)/대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&mi=1223 (자동 수집 tools/crawl_scnu.py, 2026-12-20)"
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_ama
+    name: 우주항공첨단소재스쿨
+    nameEn: "School of Aerospace & Advanced Materials"
+    unitType: school
+    aliases: [우주항공스쿨, 공과대학, 공대]
+    homepage: "https://www.scnu.ac.kr/ama/main.do"
+    building: d2_eng1
+    floor: 2
+    phone: "061-750-3502"
+    note: "행정실(지도 표기: 공과대학 행정실)이에요. 교무·학사 061-750-3505, 학장실 061-750-3500."
+    officeSource: "위치: 캠퍼스맵 건물 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 D2 2층 / 전화: 전화번호안내 스쿨(대학)/대학원 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=B&mi=1223 (자동 수집 tools/crawl_scnu.py, 2026-12-20)"
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_fc
+    name: 평생교육스쿨
+    nameEn: "School of Lifelong Education"
+    unitType: school
+    homepage: "https://www.scnu.ac.kr/fc/main.do"
+    phone: "061-750-5705"
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_edu
+    name: 사범대학
+    nameEn: "College of Education"
+    unitType: college
+    aliases: [사범대]
+    homepage: "https://www.scnu.ac.kr/edu/main.do"
+    building: e3_edu1
+    floor: 1
+    officeSource: "위치: 캠퍼스맵 건물 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 E3 1층 사범대학 행정실 (자동 수집 tools/crawl_scnu.py, 2026-12-20)"
+    phone: "061-750-3304"
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_pharm_college
+    name: 약학대학
+    nameEn: "College of Pharmacy"
+    unitType: college
+    building: a2_pharm
+    aliases: [약대]
+    homepage: "https://www.scnu.ac.kr/pharm/main.do"
+    note: "전화번호안내에는 약학대학 행정지원 061-750-3704로 나와 있어요."
+    phone: "061-750-3750"
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_direct
+    name: 본부직속
+    unitType: college
+    source: "홈페이지 스쿨(대학)/대학원 메뉴 (2026-12-20 확인)"
+  - id: u_agroscience
+    name: 농생명과학전공
+    nameEn: "Department of Agriculture and Life Sciences"
+    unitType: major
+    partOf: u_gsf
+    aliases: [농생명과학]
+    homepage: "https://www.scnu.ac.kr/agroscience/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인)"
+  - id: u_forest
+    name: 산림자원학전공
+    nameEn: "Forest Resources Major"
+    unitType: major
+    partOf: u_gsf
+    aliases: [산림자원학, 산림자원학과]
+    building: b3_life1
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 산림자원학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/forest/main.do"
+    phone: "061-750-3220"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/forest/cm/cntnts/cntntsView.do?mi=2219&cntntsId=1820 (2026-12-21 확인)"
+  - id: u_land
+    name: 조경학전공
+    nameEn: "Landscape Architecture Major"
+    unitType: major
+    partOf: u_gsf
+    aliases: [조경학, 조경학과]
+    building: b4_life2
+    floor: 3
+    officeMatch: old   # 캠퍼스맵 표기: 조경학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/land/main.do"
+    phone: "061-750-3870"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/land/cm/cntnts/cntntsView.do?mi=1826&cntntsId=1572 (2026-12-21 확인)"
+  - id: u_animal
+    name: 동물자원과학전공
+    nameEn: "Department of Animal Science and Technology"
+    unitType: major
+    partOf: u_gsf
+    aliases: [동물자원과학, 동물자원학과]
+    building: b3_life1
+    floor: 2
+    officeMatch: old   # 캠퍼스맵 표기: 동물자원학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/animal/main.do"
+    phone: "061-750-3230"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/animal/cm/cntnts/cntntsView.do?mi=2192&cntntsId=1813 (2026-12-21 확인)"
+  - id: u_horti
+    name: 원예학전공
+    nameEn: "Department of Horticulture"
+    unitType: major
+    partOf: u_gsf
+    aliases: [원예학, 원예학과]
+    building: b4_life2
+    floor: 2
+    officeMatch: old   # 캠퍼스맵 표기: 원예학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/horti/main.do"
+    phone: "061-750-3240"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/horti/cm/cntnts/cntntsView.do?mi=2473&cntntsId=1884 (2026-12-21 확인)"
+  - id: u_fst
+    name: 식품공학전공
+    nameEn: "Department of Food Engineering"
+    unitType: major
+    partOf: u_gsf
+    aliases: [식품공학]
+    building: b3_life1
+    floor: 1
+    officeMatch: exact   # 캠퍼스맵 표기: 식품공학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/fst/main.do"
+    phone: "061-750-3250"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/fst/cm/cntnts/cntntsView.do?mi=2239&cntntsId=1825 (2026-12-21 확인)"
+  - id: u_agrieco
+    name: 농업경제학전공
+    nameEn: "Department of Agricultural Economics"
+    unitType: major
+    partOf: u_gsf
+    aliases: [농업경제학, 농업경제학과]
+    building: b4_life2
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 농업경제학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/agrieco/main.do"
+    phone: "061-750-3270"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/agrieco/cm/cntnts/cntntsView.do?mi=2301&cntntsId=1838 (2026-12-21 확인)"
+  - id: u_medbio
+    name: 의생명과학전공
+    nameEn: "Department of Biomedical Science"
+    unitType: major
+    partOf: u_gsf
+    aliases: [의생명과학]
+    homepage: "https://www.scnu.ac.kr/medbio/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/medbio/cm/cntnts/cntntsView.do?mi=8541&cntntsId=5030 (2026-12-21 확인)"
+  - id: u_cooking
+    name: 조리과학전공
+    nameEn: "Department of Cooking and Science"
+    unitType: major
+    partOf: u_gsf
+    aliases: [조리과학, 조리과학과]
+    building: e5_edu3
+    floor: 3
+    officeMatch: old   # 캠퍼스맵 표기: 조리과학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/cooking/main.do"
+    phone: "061-750-3690"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/cooking/cm/cntnts/cntntsView.do?mi=2934&cntntsId=2025 (2026-12-21 확인)"
+  - id: u_hanyak
+    name: 바이오한약자원학전공
+    nameEn: "Department of Bio-Oriental Medicine Resources"
+    unitType: major
+    partOf: u_gsf
+    aliases: [바이오한약자원학, 바이오한약자원학과]
+    building: e6_future
+    floor: 3
+    officeMatch: old   # 캠퍼스맵 표기: 바이오한약자원학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/hanyak/main.do"
+    phone: "061-750-3660"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/hanyak/cm/cntnts/cntntsView.do?mi=2329&cntntsId=1844 (2026-12-21 확인)"
+  - id: u_iaas
+    name: 국제농축산학과
+    nameEn: "Department of International Agriculture and Animal Science"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: department
+    partOf: u_gsf
+    homepage: "https://www.scnu.ac.kr/IAAS/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/IAAS/cm/cntnts/cntntsView.do?mi=9974&cntntsId=5619 (2026-12-21 확인)"
+  - id: u_ba
+    name: 경영학전공
+    nameEn: "Department of Business Administration"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [경영학, 경영학과]
+    building: e7_social
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 경영학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/ba/main.do"
+    phone: "061-750-3410"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/ba/cm/cntnts/cntntsView.do?mi=3026&cntntsId=2046 (2026-12-21 확인)"
+  - id: u_law
+    name: 법학전공
+    nameEn: "Law Major"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [법학, 법학과]
+    building: e7_social
+    floor: 5
+    officeMatch: old   # 캠퍼스맵 표기: 법학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/law/main.do"
+    phone: "061-750-3430"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/law/cm/cntnts/cntntsView.do?mi=6267&cntntsId=2315 (2026-12-21 확인)"
+  - id: u_acc
+    name: 회계학전공
+    nameEn: "Department of Accounting"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [회계학, 회계학과]
+    building: e7_social
+    floor: 2
+    officeMatch: old   # 캠퍼스맵 표기: 회계학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/acc/main.do"
+    phone: "061-750-3420"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_econo
+    name: 경제학전공
+    nameEn: "Economics Major"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [경제학, 경제학과]
+    building: e7_social
+    floor: 2
+    officeMatch: old   # 캠퍼스맵 표기: 경제학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/econo/main.do"
+    phone: "061-750-3460"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/econo/cm/cntnts/cntntsView.do?mi=3106&cntntsId=2065 (2026-12-21 확인)"
+  - id: u_trade
+    name: 무역학전공
+    nameEn: "International Trade"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [무역학, 무역학과]
+    building: e7_social
+    floor: 3
+    officeMatch: old   # 캠퍼스맵 표기: 무역학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/trade/main.do"
+    phone: "061-750-3720"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_pa
+    name: 행정학전공
+    nameEn: "Public Administration Major"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [행정학, 행정학과]
+    building: e7_social
+    floor: 3
+    officeMatch: old   # 캠퍼스맵 표기: 행정학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/pa/main.do"
+    phone: "061-750-3710"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_logis
+    name: 물류학전공
+    nameEn: "Department of Logistics"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [물류학, 물류학과]
+    building: e7_social
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 물류학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/logis/main.do"
+    phone: "061-750-5110"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/logis/cm/cntnts/cntntsView.do?mi=3257&cntntsId=2105 (2026-12-21 확인)"
+  - id: u_welfare
+    name: 사회복지학전공
+    nameEn: "Department of Social Welfare"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [사회복지학, 사회복지학부]
+    building: e6_future
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 사회복지학부 학과사무실
+    homepage: "https://www.scnu.ac.kr/welfare/main.do"
+    phone: "061-750-3670"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_history
+    name: 사학전공
+    nameEn: "Department of History"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [사학]
+    building: e8_humanities
+    floor: 5
+    officeMatch: exact   # 캠퍼스맵 표기: 사학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/history/main.do"
+    phone: "061-750-3470"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/history/cm/cntnts/cntntsView.do?mi=2404&cntntsId=1861 (2026-12-21 확인)"
+  - id: u_philosophy
+    name: 철학전공
+    nameEn: "Department of Philosophy"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [철학]
+    building: e8_humanities
+    floor: 5
+    officeMatch: exact   # 캠퍼스맵 표기: 철학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/philosophy/main.do"
+    phone: "061-750-3480"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_china
+    name: 글로벌중국학전공
+    nameEn: "Global Chinese Studies Major"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: major
+    partOf: u_aniculture
+    aliases: [글로벌중국학, 중어중문학과]
+    building: e8_humanities
+    floor: 6
+    officeMatch: guess   # 캠퍼스맵 표기: 중어중문학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/china/main.do"
+    phone: "061-750-3440"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/china/cm/cntnts/cntntsView.do?mi=3303&cntntsId=2117 (2026-12-21 확인)"
+  - id: u_japan
+    name: 일본어일본문화학전공
+    nameEn: "Japanese Language and Cultural Studies Major"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [일본어일본문화학, 일본어일본문화학과]
+    building: e8_humanities
+    floor: 6
+    officeMatch: old   # 캠퍼스맵 표기: 일본어일본문화학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/japan/main.do"
+    phone: "061-750-3450"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_munchang
+    name: 문예창작학전공
+    nameEn: "Department of Creative Writing"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [문예창작학, 문예창작학과]
+    building: e8_humanities
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 문예창작학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/munchang/main.do"
+    phone: "061-750-3730"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/munchang/cm/cntnts/cntntsView.do?mi=3384&cntntsId=2133 (2026-12-21 확인)"
+  - id: u_sport
+    name: 사회체육학전공
+    nameEn: "Department of Social Physical Education"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [사회체육학, 사회체육학과]
+    building: a18_gym_annex
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 사회체육학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/sport/main.do"
+    phone: "061-750-5210"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/sport/cm/cntnts/cntntsView.do?mi=3413&cntntsId=2137 (2026-12-21 확인)"
+  - id: u_piano
+    name: 음악예술융합학전공
+    nameEn: "Music and Arts Convergence Major"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: major
+    partOf: u_aniculture
+    aliases: [음악예술융합학, 피아노학과]
+    building: e8_humanities
+    floor: 6
+    officeMatch: guess   # 캠퍼스맵 표기: 피아노학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/piano/main.do"
+    phone: "061-750-5220"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/piano/cm/cntnts/cntntsView.do?mi=2741&cntntsId=1973 (2026-12-21 확인)"
+  - id: u_photo
+    name: 사진미디어학전공
+    nameEn: "Photography and Media Major"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: major
+    partOf: u_aniculture
+    aliases: [사진미디어학, 사진예술학과]
+    building: e8_humanities
+    floor: 4
+    officeMatch: guess   # 캠퍼스맵 표기: 사진예술학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/photo/main.do"
+    phone: "061-750-5240"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_design
+    name: 영상디자인학전공
+    nameEn: "Visual Design Major"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: major
+    partOf: u_aniculture
+    aliases: [영상디자인학, 영상디자인학과]
+    building: e8_humanities
+    floor: 2
+    officeMatch: old   # 캠퍼스맵 표기: 영상디자인학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/design/main.do"
+    phone: "061-750-5250"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/design/cm/cntnts/cntntsView.do?mi=3624&cntntsId=2205 (2026-12-21 확인)"
+  - id: u_ani
+    name: 만화애니메이션학전공
+    nameEn: "Department of Cartoon and Animation"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [만화애니메이션학]
+    building: e8_humanities
+    floor: 5
+    officeMatch: old   # 캠퍼스맵 표기: 만화애니메이션학 학과사무실
+    homepage: "https://www.scnu.ac.kr/ani/main.do"
+    phone: "061-750-5230"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/ani/cm/cntnts/cntntsView.do?mi=2595&cntntsId=1916 (2026-12-21 확인)"
+  - id: u_fashion
+    name: 패션디자인학전공
+    nameEn: "Department of Fashion Design"
+    unitType: major
+    partOf: u_aniculture
+    aliases: [패션디자인학, 패션디자인학과]
+    building: e6_future
+    floor: 5
+    officeMatch: old   # 캠퍼스맵 표기: 패션디자인학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/fashion/main.do"
+    phone: "061-750-3680"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/fashion/cm/cntnts/cntntsView.do?mi=3439&cntntsId=2148 (2026-12-21 확인)"
+  - id: u_civil
+    name: 토목공학전공
+    nameEn: "Department of Civil Engineering"
+    unitType: major
+    partOf: u_ama
+    aliases: [토목공학, 토목공학과]
+    building: d2_eng1
+    floor: 1
+    officeMatch: old   # 캠퍼스맵 표기: 토목공학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/civil/main.do"
+    phone: "061-750-3510"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/civil/cm/cntnts/cntntsView.do?mi=3659&cntntsId=2210 (2026-12-21 확인)"
+  - id: u_environment
+    name: 환경공학전공
+    nameEn: "Department of Environmental Engineering"
+    unitType: major
+    partOf: u_ama
+    aliases: [환경공학, 환경공학과]
+    building: d3_eng2
+    floor: 2
+    officeMatch: old   # 캠퍼스맵 표기: 환경공학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/environment/main.do"
+    phone: "061-750-3810"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/environment/cm/cntnts/cntntsView.do?mi=3184&cntntsId=2084 (2026-12-21 확인)"
+  - id: u_mae
+    name: 기계우주항공공학전공
+    nameEn: "School of Mechanical and Aerospace Engineering"
+    unitType: major
+    partOf: u_ama
+    aliases: [기계우주항공공학]
+    building: d2_eng1
+    floor: 1
+    officeMatch: guess   # 캠퍼스맵 표기: 기계공학전공·우주항공공학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/mae/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/mae/cm/cntnts/cntntsView.do?mi=6321&cntntsId=3589 (2026-12-21 확인)"
+  - id: u_materials
+    name: 첨단신소재공학전공
+    nameEn: "Advanced Materials Engineering Major"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: major
+    partOf: u_ama
+    aliases: [첨단신소재공학, 미래전략신소재공학]
+    building: d2_eng1
+    floor: 2
+    officeMatch: guess   # 캠퍼스맵 표기: 미래전략신소재공학 학과사무실
+    homepage: "https://www.scnu.ac.kr/materials/main.do"
+    phone: "061-750-3550"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_chemeng
+    name: 화학공학전공
+    nameEn: "Department of Chemical Engineering"
+    unitType: major
+    partOf: u_ama
+    aliases: [화학공학]
+    building: d3_eng2
+    floor: 1
+    officeMatch: exact   # 캠퍼스맵 표기: 화학공학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/chemeng/main.do"
+    phone: "061-750-3580"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/chemeng/cm/cntnts/cntntsView.do?mi=7200&cntntsId=4228 (2026-12-21 확인)"
+  - id: u_elec
+    name: 전기공학전공
+    nameEn: "Electrical Engineering Major"
+    unitType: major
+    partOf: u_ama
+    aliases: [전기공학]
+    building: d4_eng3
+    floor: 3
+    officeMatch: exact   # 캠퍼스맵 표기: 전기공학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/elec/main.do"
+    phone: "061-750-3540"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/elec/cm/cntnts/cntntsView.do?mi=3871&cntntsId=2272 (2026-12-21 확인)"
+  - id: u_electronics
+    name: 전자공학전공
+    nameEn: "Electronic Engineering Major"
+    unitType: major
+    partOf: u_ama
+    aliases: [전자공학]
+    building: d4_eng3
+    floor: 3
+    officeMatch: exact   # 캠퍼스맵 표기: 전자공학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/electronics/main.do"
+    phone: "061-750-3570"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/electronics/cm/cntnts/cntntsView.do?mi=3951&cntntsId=2300 (2026-12-21 확인)"
+  - id: u_ict
+    name: 인공지능공학전공
+    nameEn: "Department of Artificial Intelligence Engineering"
+    unitType: major
+    partOf: u_ama
+    aliases: [인공지능공학, 정보통신공학전공]
+    building: d4_eng3
+    floor: 6
+    officeMatch: confirmed   # 캠퍼스맵 표기: 정보통신공학전공 학과사무실. 6층은 팀원이 2026-12-20 현장 확인
+    homepage: "https://www.scnu.ac.kr/ict/main.do"
+    phone: "061-750-3590"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/ict/cm/cntnts/cntntsView.do?mi=6625&cntntsId=3785 (2026-12-21 확인)"
+  - id: u_sce
+    name: 컴퓨터공학전공
+    nameEn: "Department of Computer Engineering"
+    unitType: major
+    partOf: u_ama
+    aliases: [컴퓨터공학, 컴퓨터공학과]
+    building: d4_eng3
+    floor: 5
+    officeMatch: old   # 캠퍼스맵 표기: 컴퓨터공학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/sce/main.do"
+    phone: "061-750-3620"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/sce/cm/cntnts/cntntsView.do?mi=3927&cntntsId=2292 (2026-12-21 확인)"
+  - id: u_chemistry
+    name: 화학전공
+    nameEn: "Department of Chemistry"
+    unitType: major
+    partOf: u_ama
+    aliases: [화학]
+    homepage: "https://www.scnu.ac.kr/chemistry/main.do"
+    phone: "061-750-3630"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/chemistry/cm/cntnts/cntntsView.do?mi=3894&cntntsId=2280 (2026-12-21 확인)"
+  - id: u_ese
+    name: 에너지응용공학전공
+    nameEn: "Applied Energy Engineering Major"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: major
+    partOf: u_ama
+    aliases: [에너지응용공학]
+    homepage: "https://www.scnu.ac.kr/ese/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/ese/cm/cntnts/cntntsView.do?mi=10110&cntntsId=5659 (2026-12-21 확인)"
+  - id: u_koredu
+    name: 국어교육과
+    nameEn: "Department of Korean Language Education"
+    unitType: department
+    partOf: u_edu
+    building: e3_edu1
+    floor: 3
+    officeMatch: exact   # 캠퍼스맵 표기: 국어교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/koredu/main.do"
+    phone: "061-750-3310"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_englishedu
+    name: 영어교육과
+    nameEn: "Department of English Education"
+    unitType: department
+    partOf: u_edu
+    building: e3_edu1
+    floor: 2
+    officeMatch: exact   # 캠퍼스맵 표기: 영어교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/englishedu/main.do"
+    phone: "061-750-3320"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/englishedu/cm/cntnts/cntntsView.do?mi=3533&cntntsId=2169 (2026-12-21 확인)"
+  - id: u_soedu
+    name: 사회교육과
+    nameEn: "Department of Social Education"
+    unitType: department
+    partOf: u_edu
+    building: e3_edu1
+    floor: 3
+    officeMatch: exact   # 캠퍼스맵 표기: 사회교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/soedu/main.do"
+    phone: "061-750-3330"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/soedu/cm/cntnts/cntntsView.do?mi=3508&cntntsId=2164 (2026-12-21 확인)"
+  - id: u_agedu
+    name: 농업교육과
+    nameEn: "Department of Agricultural Education"
+    unitType: department
+    partOf: u_edu
+    building: e4_edu2
+    floor: 3
+    officeMatch: exact   # 캠퍼스맵 표기: 농업교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/agedu/main.do"
+    phone: "061-750-3350"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/agedu/cm/cntnts/cntntsView.do?mi=2786&cntntsId=1984 (2026-12-21 확인)"
+  - id: u_mathedu
+    name: 수학교육과
+    nameEn: "Department of Mathematics Education"
+    unitType: department
+    partOf: u_edu
+    building: e3_edu1
+    floor: 4
+    officeMatch: exact   # 캠퍼스맵 표기: 수학교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/mathedu/main.do"
+    phone: "061-750-3360"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/mathedu/cm/cntnts/cntntsView.do?mi=3786&cntntsId=2254 (2026-12-21 확인)"
+  - id: u_comedu
+    name: 컴퓨터교육과
+    nameEn: "Department of Computer Education"
+    unitType: department
+    partOf: u_edu
+    building: e4_edu2
+    floor: 2
+    officeMatch: exact   # 캠퍼스맵 표기: 컴퓨터교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/comedu/main.do"
+    phone: "061-750-3340"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/comedu/cm/cntnts/cntntsView.do?mi=3463&cntntsId=2154 (2026-12-21 확인)"
+  - id: u_environedu
+    name: 환경교육과
+    nameEn: "Department of Environmental Education"
+    unitType: department
+    partOf: u_edu
+    building: e4_edu2
+    floor: 1
+    officeMatch: exact   # 캠퍼스맵 표기: 환경교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/environedu/main.do"
+    phone: "061-750-3380"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/environedu/cm/cntnts/cntntsView.do?mi=3209&cntntsId=2093 (2026-12-21 확인)"
+  - id: u_physicsedu
+    name: 물리교육과
+    unitType: department
+    partOf: u_edu
+    building: e5_edu3
+    floor: 1
+    officeMatch: exact   # 캠퍼스맵 표기: 물리교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/physicsedu/main.do"
+    phone: "061-750-3640"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/physicsedu/cm/cntnts/cntntsView.do?mi=2848&cntntsId=2000 (2026-12-21 확인)"
+  - id: u_chemedu
+    name: 화학교육과
+    nameEn: "Department of Chemistry Education"
+    unitType: department
+    partOf: u_edu
+    building: e5_edu3
+    floor: 4
+    officeMatch: exact   # 캠퍼스맵 표기: 화학교육과 학과사무실
+    homepage: "https://www.scnu.ac.kr/chemedu/main.do"
+    phone: "061-750-3390"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/chemedu/cm/cntnts/cntntsView.do?mi=2872&cntntsId=2005 (2026-12-21 확인)"
+  - id: u_humanitas
+    name: 교직과·상담심리전공
+    nameEn: "Department of Teaching, Counseling Psychology Major"
+    unitType: major
+    partOf: u_edu
+    aliases: [교직과·상담심리, 교직과]
+    building: e3_edu1
+    floor: 4
+    officeMatch: old   # 캠퍼스맵 표기: 교직과 학과사무실
+    homepage: "https://www.scnu.ac.kr/humanitas/main.do"
+    phone: "061-750-3370"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/humanitas/cm/cntnts/cntntsView.do?mi=3270&cntntsId=2111 (2026-12-21 확인)"
+  - id: u_pharm
+    name: 약학과
+    nameEn: "Department of Pharmacy"
+    unitType: department
+    partOf: u_pharm_college
+    building: a2_pharm
+    floor: 2
+    officeMatch: exact   # 캠퍼스맵 표기: 학과사무실 학과사무실
+    homepage: "https://www.scnu.ac.kr/pharm/main.do"
+    phone: "061-750-3750"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/pharm/cm/cntnts/cntntsView.do?mi=3563&cntntsId=2175 (2026-12-21 확인)"
+  - id: u_liberal
+    name: 자유전공학부
+    nameEn: "School of Liberal Studies"
+    unitType: department
+    partOf: u_direct
+    building: e2_basic_edu
+    floor: 3
+    officeMatch: exact   # 캠퍼스맵 표기: 자유전공학부 학과사무실
+    homepage: "https://www.scnu.ac.kr/liberal/main.do"
+    phone: "061-750-5620"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_smartfactory
+    name: 스마트안전관리학과
+    nameEn: "Department of Smart Safety Management"
+    nameEnOfficial: false   # 공식 영어 이름을 찾지 못해 만든 설명형 이름
+    unitType: department
+    partOf: u_direct
+    homepage: "https://www.scnu.ac.kr/smartfactory/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인)"
+  - id: u_fn
+    name: 식품영양학과
+    nameEn: "Department of Food and Nutrition"
+    unitType: department
+    partOf: u_direct
+    aliases: [식품영양학전공]
+    building: e6_future
+    floor: 1
+    officeMatch: old   # 캠퍼스맵 표기: 식품영양학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/fn/main.do"
+    phone: "061-750-3650"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/fn/cm/cntnts/cntntsView.do?mi=2501&cntntsId=1890 (2026-12-21 확인)"
+  - id: u_sangi
+    name: 융합바이오시스템기계공학과
+    nameEn: "Department of Convergent Biosystems Engineering"
+    unitType: department
+    partOf: u_direct
+    aliases: [산업기계공학과]
+    building: b4_life2
+    floor: 1
+    officeMatch: guess   # 캠퍼스맵 표기: 산업기계공학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/sangi/main.do"
+    phone: "061-750-3260"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/sangi/cm/cntnts/cntntsView.do?mi=3354&cntntsId=2127 (2026-12-21 확인)"
+  - id: u_nursing
+    name: 간호학과
+    nameEn: "Department of Nursing Science"
+    unitType: department
+    partOf: u_direct
+    building: e6_future
+    floor: 2
+    officeMatch: exact   # 캠퍼스맵 표기: 간호학과 학과사무실
+    homepage: "https://www.scnu.ac.kr/nursing/main.do"
+    phone: "061-750-3880"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인)"
+  - id: u_korean
+    name: 국제한국어교육학과
+    nameEn: "International Korean Language Education Major"
+    unitType: department
+    partOf: u_direct
+    aliases: [국제한국어교육학전공]
+    building: e8_humanities
+    floor: 3
+    officeMatch: old   # 캠퍼스맵 표기: 국제한국어교육학전공 학과사무실
+    homepage: "https://www.scnu.ac.kr/korean/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 사무실: 캠퍼스맵 건물 상세 (2026-12-20 확인) / 소개: 학과 홈페이지 https://www.scnu.ac.kr/korean/cm/cntnts/cntntsView.do?mi=6352&cntntsId=3598 (2026-12-21 확인)"
+  - id: u_archi
+    name: 건축학부
+    nameEn: "School of Architecture"
+    unitType: department
+    partOf: u_direct
+    homepage: "https://www.scnu.ac.kr/archi/main.do"
+    phone: "061-750-3520"
+    source: "소속: 홈페이지 스쿨(대학) 소개 / 전화: 학과 홈페이지 하단 대표전화 (2026-12-20 확인)"
+  - id: u_gm
+    name: 글로벌인재학부 글로벌매니지먼트전공
+    unitType: major
+    partOf: u_direct
+    aliases: [글로벌인재학부 글로벌매니지먼트]
+    homepage: "https://www.scnu.ac.kr/gm/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인)"
+  - id: u_gicac
+    name: 글로벌인재학부 글로벌ICT문화예술콘텐츠전공
+    unitType: major
+    partOf: u_direct
+    aliases: [글로벌인재학부 글로벌ICT문화예술콘텐츠]
+    homepage: "https://www.scnu.ac.kr/gicac/main.do"
+    source: "소속: 홈페이지 스쿨(대학) 소개 (2026-12-20 확인)"
+
+# ── 학사일정 (Calendar) ── 2026-12-20 추가
+# 출처: 학사안내 > 학사일정 (달력 데이터는 /haksa/sv/schdulView/selectSvList.do 에서 받음)
+# 2027학년도 1학기 개강·휴학·복학 기간은 아직 학사일정에 없음(2026-12-20 기준).
+calendar:
+  - {id: cal_2026_2_basket, name: 2026학년도 2학기 장바구니 수강신청, start: "2026-08-04", end: "2026-08-06", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_course, name: 2026학년도 2학기 수강신청, start: "2026-08-07", end: "2026-08-13", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_reg, name: 2026학년도 2학기 등록, start: "2026-08-14", end: "2026-08-21", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2025_late_grad, name: 2025학년도 후기 학위수여식, start: "2026-08-25", end: "2026-08-25", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_start, name: 2026학년도 2학기 개강, start: "2026-09-01", end: "2026-09-01", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_change, name: 2026학년도 2학기 수강신청 정정기간, aliases: [수강정정, 수강신청 정정], start: "2026-09-01", end: "2026-09-07", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_midterm, name: 2026학년도 2학기 중간시험, aliases: [중간고사, 중간시험], start: "2026-10-19", end: "2026-10-23", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_winter_course, name: 2026학년도 동계 계절학기 수강신청, aliases: [계절학기 수강신청], start: "2026-11-11", end: "2026-11-13", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_winter_reg, name: 2026학년도 동계 계절학기 등록, aliases: [계절학기 등록], start: "2026-12-01", end: "2026-12-03", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_final, name: 2026학년도 2학기 기말시험, aliases: [기말고사, 기말시험], start: "2026-12-14", end: "2026-12-18", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_end, name: 2026학년도 2학기 종강, aliases: [종강], start: "2026-12-18", end: "2026-12-18", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_winter_start, name: 2026학년도 동계 계절학기 개강, aliases: [계절학기 개강, 계절학기], start: "2026-12-24", end: "2026-12-24", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_grade_check, name: 2026학년도 2학기 성적확인 및 정정, aliases: [성적확인, 성적정정], start: "2026-12-25", end: "2026-12-31", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_2_grade_final, name: 2026학년도 2학기 성적 확정, aliases: [성적확정], start: "2027-01-04", end: "2027-01-04", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_winter_end, name: 2026학년도 동계 계절학기 종강, aliases: [계절학기 종강], start: "2027-01-15", end: "2027-01-15", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_winter_grade, name: 2026학년도 동계 계절학기 성적 확정, start: "2027-01-22", end: "2027-01-22", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2027_1_course, name: 2027학년도 1학기 수강신청, aliases: [수강신청], start: "2027-02-01", end: "2027-02-05", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2027_1_reg, name: 2027학년도 1학기 등록, aliases: [등록금 납부, 등록금 납부기간, 등록기간], start: "2027-02-17", end: "2027-02-23", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+  - {id: cal_2026_early_grad, name: 2026학년도 전기 학위수여식, aliases: [졸업식, 학위수여식], start: "2027-02-25", end: "2027-02-25", source: "학사일정 https://www.scnu.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=1416 (2026-12-20 확인)"}
+
+# ── 업무 (Service) ── 2026-12-21 추가. "등록금 문의 어디로 전화해?"처럼 부서 이름 대신 일로 묻는 질문용.
+# 번호는 모두 그 부서의 전화번호안내(부서의 source·note)에 적힌 업무별 번호를 옮긴 것이다. 출처는 provider 부서의 source 를 따른다.
+# words: 질문에서 이 업무를 가리키는 말(연락·문의를 묻는 질문에서만 쓴다)
+services:
+  - {id: svc_tuition, name: 등록금 문의, words: [등록금, 수업료], provider: finance, phone: "061-750-3096"}
+  - {id: svc_counseling, name: 심리상담, words: [심리상담, 심리 상담], provider: counseling_center, phone: "061-750-3175"}
+  - {id: svc_parking, name: 주차관리, words: [주차], provider: general_affairs, phone: "061-750-3999"}
+  - {id: svc_hall_rental, name: 70주년기념관 대관, words: [대관], provider: general_affairs, phone: "061-750-3999"}
+  - {id: svc_admission, name: 입학 문의, words: [입학 상담, 입학 문의, 입시], provider: admissions, phone: "061-750-5510"}
+  - {id: svc_register, name: 학적·휴학·복학·제증명, words: [학적, 휴학, 복학, 제증명, 증명서], provider: academic_affairs, phone: "061-750-3033"}
+  - {id: svc_enroll, name: 수강신청 문의, words: [수강신청], provider: academic_affairs, phone: "061-750-3032"}
+  - {id: svc_graduation, name: 졸업 문의, words: [졸업], provider: academic_affairs, phone: "061-750-3035"}
+  - {id: svc_grades, name: 성적·계절학기 문의, words: [성적, 계절학기], provider: academic_affairs, phone: "061-750-3036"}
+  - {id: svc_campus_scholarship, name: 교내장학금, words: [교내장학금, 교내 장학금], provider: student_support, phone: "061-750-3061"}
+  - {id: svc_national_scholarship, name: 국가장학금·학자금대출·학생증, words: [국가장학금, 학자금대출, 학자금 대출, 학생증], provider: student_support, phone: "061-750-3062"}
+  - {id: svc_shuttle, name: 통학버스, words: [통학버스], provider: student_support, phone: "061-750-3054"}
+  - {id: svc_cafeteria, name: 교내식당 문의, words: [교내식당], provider: student_support, phone: "061-750-3063"}
+  - {id: svc_it_devices, name: 학내 컴퓨터·프린터·강의실 장비, words: [프린터, 강의실 장비, 강의실 컴퓨터, 학내 컴퓨터, 컴퓨터 고장], provider: it_infra, phone: "061-750-5056"}
+  - {id: svc_webmail, name: 네트워크·웹메일, words: [웹메일, 네트워크], provider: it_infra, phone: "061-750-5053"}
+  - {id: svc_sso, name: 통합로그인·소프트웨어 라이선스, words: [통합로그인, SSO, 소프트웨어, 라이선스], provider: it_infra, phone: "061-750-5052"}
+  - {id: svc_homepage, name: 홈페이지 운영, words: [홈페이지 오류, 홈페이지 운영], provider: it_planning, phone: "061-750-5158"}
+  - {id: svc_portal, name: 포털·통합메시지, words: [포털], provider: it_planning, phone: "061-750-5159"}
+  - {id: svc_hyangrim, name: 향림통 시스템, words: [향림통], provider: it_dev, phone: "061-750-5155"}
+  - {id: svc_loan, name: 도서 대출·반납, words: [대출, 반납], provider: lib_operations, phone: "061-750-5020"}
+  - {id: svc_reading_room, name: 열람실 관리, words: [열람실], provider: lib_support, phone: "061-750-5014"}
+  - {id: svc_visa, name: 비자·글로벌 전공체험, words: [비자], provider: intl_settlement, phone: "061-750-3932"}
+  - {id: svc_korean_school, name: 한국어학당, words: [한국어학당], provider: intl_affairs, phone: "061-750-3143"}
+  - {id: svc_topik, name: TOPIK·교환학생(한국어학당), words: [TOPIK, 토픽], provider: intl_academic, phone: "061-750-3148"}
+  - {id: svc_exchange, name: 학부 입학·교환학생, words: [교환학생], provider: intl_recruit, phone: "061-750-3142"}
+  - {id: svc_intl_counsel, name: 유학생 상담, words: [유학생 상담, 유학생], provider: intl_recruit, phone: "061-750-3933"}
+  - {id: svc_disclosure, name: 대학정보공시, words: [정보공시, 고등교육통계], provider: ir_center, phone: "061-750-6232"}
+  - {id: svc_ip, name: 지식재산권·기술이전, words: [지식재산, 기술이전], provider: iacf_ip, phone: "061-750-6128"}
+  - {id: svc_family_company, name: 가족회사 가입, words: [가족회사], provider: iacf_icc, phone: "061-750-6125"}
+
+# ── 절차 (Procedure) ── 2026-12-20 추가. 짧게만 두고 자세한 내용은 url 문서(RAG)로.
+procedures:
+  - id: proc_leave
+    name: 휴학 신청
+    aliases: [휴학, 휴학하기, 휴학신청]
+    department: academic_affairs
+    steps:
+      - "향림통시스템 학사관리 > 휴복학신청에서 신청"
+      - "학과장 승인 후 총장 승인"
+      - "통합학사조회에서 학적상태가 휴학인지 확인"
+      - "학기 수업일수 4분의 2 이내 신청(병역·질병·육아 제외)"
+    documents: ["일반휴학: 없음", "병역휴학: 입영통지서 또는 병역의무확인증명서", "질병휴학: 4주 이상 진단서", "임신·출산·육아휴학: 임신확인서 또는 가족관계증명서(만 8세 이하)", "창업휴학: 창업동아리 활동실적서(6개월 이상), 사업자등록증, 창업교과목 성적증명서"]
+    url: "https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1449&cntntsId=1311"
+    source: "학사안내 > 학적 > 휴학/복학 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1449&cntntsId=1311 (업데이트 2026-09-21) / 메뉴 경로·확인 방법: 2025학년도 제2학기 휴학·복학 실시 안내 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?nttSn=281271597 (2026-12-20 확인)"
+  - id: proc_return
+    name: 복학 신청
+    aliases: [복학, 복학하기, 복학신청]
+    department: academic_affairs
+    steps:
+      - "향림통시스템 학사관리 > 휴복학신청에서 신청"
+      - "총장 승인 후 통합학사조회에서 재학 확인"
+      - "휴학이 끝나도 자동 복학 안 됨, 직접 신청"
+      - "복학은 등록기간에 하는 것이 원칙"
+    documents: ["병역복학: 전역 시 병적증명서, 조기복학 시 전역예정증명서·휴가증"]
+    period: cal_2027_1_reg
+    url: "https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1449&cntntsId=1311"
+    source: "학사안내 > 학적 > 휴학/복학 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1449&cntntsId=1311 (업데이트 2026-09-21) / 메뉴 경로: 2025학년도 제2학기 휴학·복학 실시 안내 https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?nttSn=281271597 (2026-12-20 확인)"
+  - id: proc_certificate
+    name: 증명서 발급
+    aliases: [증명서, 재학증명서, 성적증명서, 졸업증명서, 제증명]
+    department: academic_affairs
+    places: [c1_library, a1_hq]
+    steps:
+      - "인터넷증명발급(cert.scnu.ac.kr)에서 무료 발급"
+      - "도서관 1층 현관 무인발급기: 5시~24시, 연중무휴"
+      - "대학본부 2층 로비 무인발급기: 평일 9시~18시"
+      - "발급 수수료는 무료"
+    url: "https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1418&cntntsId=1359"
+    source: "학사안내 > 증명서 > 제증명발급 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1418&cntntsId=1359 (업데이트 2023-03-10, 2026-12-20 확인)"
+  - id: proc_student_id
+    name: 학생증 발급
+    aliases: [학생증, 학생증 재발급, 학생증 분실]
+    department: student_support
+    places: [b2_70th]
+    steps:
+      - "신입생·편입생은 학과 사무실에서 일괄 배부"
+      - "분실·파손 시 신분증 들고 학생지원과 방문"
+      - "재발급 수수료 3,000원"
+      - "IC 학생증은 70주년기념관 농협에서 카드 구입(5,000원) 후 방문"
+    url: "https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1420&cntntsId=1287"
+    source: "학사안내 > 증명서 > 학생증 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1420&cntntsId=1287 (업데이트 2024-05-23, 2026-12-20 확인)"
+  - id: proc_course_registration
+    name: 수강신청 방법
+    aliases: [수강신청 하는 법, 수강신청하는 방법, 수강신청 어떻게]
+    department: academic_affairs
+    steps:
+      - "학사공지의 수강신청 안내·시간표 확인"
+      - "학과(전공)장 수강지도 후 과목 결정"
+      - "홈페이지 수강신청 접속, ID 학번·향림통 비밀번호"
+      - "향림통 통합학사조회 수강 탭에서 내역 확인"
+    period: cal_2027_1_course
+    url: "https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1432&cntntsId=1296"
+    source: "학사안내 > 수업/수강/성적 > 수강신청안내 https://www.scnu.ac.kr/haksa/cm/cntnts/cntntsView.do?mi=1432&cntntsId=1296 (업데이트 2018-10-16, 2026-12-20 확인)"
+
+# ── 호실 (Room) ── 2026-12-20 tools/crawl_scnu.py 로 캠퍼스맵 건물 상세(층별 안내)에서 자동 수집 후 검토해 옮김.
+# 강의실·교수연구실·화장실 같은 일반 이름은 뺐다. 여러 건물에 같은 이름이 있으면 건물명을 앞에 붙이고 원래 이름을 별칭으로 둠(물으면 되물음).
+rooms:
+  - {id: room_a1_f07c94, name: 국제교류교육본부 강의실, building: a1_hq, floor: 1, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_3d607d, name: 입학지원과 문서고, building: a1_hq, floor: 2, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_977fd1, name: 공무원 노조사무실, building: a1_hq, floor: 2, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_65c483, name: 총장실, building: a1_hq, floor: 4, phone: "061-750-3001", note: "비서실 번호예요.", phoneSource: "전화: 전화번호안내 총장실 https://www.scnu.ac.kr/SCNU/og/organiz/selectOrganizList.do?menuCode=A&prntDeptCode=97&mi=1214 (2026-12-20 수집)", source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_ec29ce, name: 비서실, building: a1_hq, floor: 4, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_4dddd8, name: 사무국장실, building: a1_hq, floor: 4, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_e945d4, name: 교무처장실, building: a1_hq, floor: 4, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_9552fa, name: 학생처장실, building: a1_hq, floor: 4, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_8d9384, name: 기획처장실, building: a1_hq, floor: 4, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_38093e, name: 발전지원재단, building: a1_hq, floor: 5, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_4e9c5b, name: 대학원장실, building: a1_hq, floor: 5, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_7a69fb, name: 입학처장실, building: a1_hq, floor: 6, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_d28fd0, name: 입시전형실, building: a1_hq, floor: 6, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_28a2e9, name: 교수회, building: a1_hq, floor: 6, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_5b0d15, name: 교수회 의장실, building: a1_hq, floor: 6, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_c59aeb, name: 정보전산원 정보기획실, building: a1_hq, floor: 7, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_07f3ea, name: 정보인프라실, building: a1_hq, floor: 7, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_79f6c8, name: 기록관리팀, building: a1_hq, floor: 7, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_36fed1, name: 정보전산원장실, building: a1_hq, floor: 8, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a1_790e99, name: 정보전산원 연구개발실, building: a1_hq, floor: 8, source: '캠퍼스맵 대학본부 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-10-14, 자동 수집 2026-12-20)'}
+  - {id: room_a2_c8467e, name: 약학대학 도서관, building: a2_pharm, floor: 1, source: '캠퍼스맵 약학대학 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a2_0d561f, name: 약학대학 총학생회실, aliases: [총학생회실], building: a2_pharm, floor: 1, source: '캠퍼스맵 약학대학 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a2_47f1e5, name: 학장실, building: a2_pharm, floor: 2, source: '캠퍼스맵 약학대학 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a2_218419, name: 부학장실, building: a2_pharm, floor: 2, source: '캠퍼스맵 약학대학 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a3_6ad49e, name: (재)순천바이오헬스케어연구센터, building: a3_natprod, floor: 1, source: '캠퍼스맵 천연물신약연구소 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a3_ea5d6e, name: 죽호홀, building: a3_natprod, floor: 2, source: '캠퍼스맵 천연물신약연구소 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a5_335115, name: 학생생활관 진리관 식당, building: a5_jinri, source: '캠퍼스맵 학생생활관 진리관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a5_44b033, name: 학생생활관 진리관 체력단련실, building: a5_jinri, source: '캠퍼스맵 학생생활관 진리관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a7_3f580f, name: 보건소, building: a7_dorm_admin, source: '캠퍼스맵 학생생활관 관리동 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a7_63e4ae, name: 학생생활관 관리동 식당, building: a7_dorm_admin, source: '캠퍼스맵 학생생활관 관리동 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a7_03db9c, name: 탁구장, building: a7_dorm_admin, source: '캠퍼스맵 학생생활관 관리동 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a8_75b77c, name: 아파트형 2인 1실, building: a8_hyangnim, source: '캠퍼스맵 학생생활관 향림관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a10_c73bc6, name: 인쇄전자공학과 학과사무실, building: a10_injae, floor: 1, source: '캠퍼스맵 인재관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_a18_c4a2b6, name: 필로티 공간(7실), building: a18_gym_annex, floor: 1, source: '캠퍼스맵 체육관 증축동 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2025-03-12, 자동 수집 2026-12-20)'}
+  - {id: room_a18_d5c60d, name: 사회체육학과 실습실, building: a18_gym_annex, floor: 2, source: '캠퍼스맵 체육관 증축동 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2025-03-12, 자동 수집 2026-12-20)'}
+  - {id: room_a19_ba37cf, name: 순천대학교 정문, building: a19_main_gate, source: '캠퍼스맵 정문 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_65186a, name: 박물관 역사관, aliases: [역사관], building: b1_museum, floor: 1, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_89a364, name: 수장고, building: b1_museum, floor: 1, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_f942be, name: 교육전시준비실, building: b1_museum, floor: 1, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_0baa6c, name: 체험학습실, building: b1_museum, floor: 1, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_d23352, name: 유물촬영실, building: b1_museum, floor: 1, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_b3acd3, name: 시청각실, building: b1_museum, floor: 2, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_51e016, name: 박물관 관장실, aliases: [관장실], building: b1_museum, floor: 3, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_8d48aa, name: 학예연구실, building: b1_museum, floor: 3, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_2d83ff, name: 도서자료실, building: b1_museum, floor: 3, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b1_ddf6cd, name: 유물정리실, building: b1_museum, floor: 3, source: '캠퍼스맵 박물관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b2_25fd0c, name: 무대 감독실, building: b2_70th, floor: -1, source: '캠퍼스맵 70주년기념관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b2_9ce216, name: 총동문회 사무실, building: b2_70th, floor: 1, source: '캠퍼스맵 70주년기념관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b2_f889bd, name: 역사자료실, building: b2_70th, floor: 1, source: '캠퍼스맵 70주년기념관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b2_1e34cd, name: 전시실, building: b2_70th, floor: 1, source: '캠퍼스맵 70주년기념관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b3_20452b, name: 웰빙자원학과 학과사무실, building: b3_life1, floor: 3, source: '캠퍼스맵 생명산업과학 1호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b3_a20a33, name: 원예학과 강의실, building: b3_life1, floor: 4, source: '캠퍼스맵 생명산업과학 1호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b3_8616d3, name: 생명과학대학 부속학술림, building: b3_life1, floor: 4, source: '캠퍼스맵 생명산업과학 1호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b4_50f3cc, name: 생명산업과학대학 합동강의실, building: b4_life2, floor: -1, source: '캠퍼스맵 생명산업과학 2호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b4_e8949a, name: 생물환경학과 학과사무실, building: b4_life2, floor: 1, source: '캠퍼스맵 생명산업과학 2호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b4_8f575f, name: 생명산업과학대학 학생회실, building: b4_life2, floor: 2, source: '캠퍼스맵 생명산업과학 2호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b4_75ff9b, name: 식물의학과 학과사무실, building: b4_life2, floor: 3, source: '캠퍼스맵 생명산업과학 2호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b4_390ec1, name: 한약자원개발학과 학과사무실, building: b4_life2, floor: 4, source: '캠퍼스맵 생명산업과학 2호관(그린스마트팜스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_ded5d2, name: 대학일자리센터/인재개발본부, building: b7_industry, floor: 2, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_fb76ff, name: 연구진흥실, building: b7_industry, floor: 3, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_e40309, name: 발간실, building: b7_industry, floor: 3, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_e8ca3a, name: 산학협력단장실, building: b7_industry, floor: 4, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_6bb54c, name: 산학협력부단장실, building: b7_industry, floor: 4, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_d5237a, name: 산학협력중점교수실, building: b7_industry, floor: 4, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_13836a, name: 생명윤리위원회, building: b7_industry, floor: 4, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_eb9531, name: 발전지원재단 위원장실, building: b7_industry, floor: 5, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_bab3b7, name: 산학협력단 전문위원실, building: b7_industry, floor: 5, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_b7_45b37d, name: 산학협력단 교수연구실, building: b7_industry, floor: 6, source: '캠퍼스맵 산학협력관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c1_6ed2e9, name: 도서관장실, building: c1_library, floor: 1, source: '캠퍼스맵 도서관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c1_b22a46, name: 무인경비실, building: c1_library, floor: 1, source: '캠퍼스맵 도서관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c1_3b3778, name: 교수저서실, building: c1_library, floor: 2, source: '캠퍼스맵 도서관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c1_9c4282, name: 학위논문실, building: c1_library, floor: 3, source: '캠퍼스맵 도서관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c1_8288a4, name: 교수학습개발센터 행정실, building: c1_library, floor: 4, source: '캠퍼스맵 도서관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c2_3bce94, name: 친환경농업센터 행정실, building: c2_eco_agri, floor: 1, source: '캠퍼스맵 친환경농업센터 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_c3_cc7b51, name: 공동실험실습관 관장실, aliases: [관장실], building: c3_lab, floor: 1, source: '캠퍼스맵 공동실험실습관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_809abb, name: 공과대학 공동실험실 부속공장, building: d2_eng1, floor: 1, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_c6e4af, name: 공과대학 공업기술연구소, building: d2_eng1, floor: 1, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_1e6521, name: 토목공학과 학생회실, building: d2_eng1, floor: 1, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_370341, name: 기계공학전공 학과사무실, building: d2_eng1, floor: 1, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_1ee3fb, name: 기계공학과 학생회실, building: d2_eng1, floor: 1, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_e9e3f1, name: 우주항공공학전공 학과사무실, building: d2_eng1, floor: 1, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_74f92a, name: 공과대학 행정실장실, building: d2_eng1, floor: 2, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_2b9553, name: 공과대학 학생회실, building: d2_eng1, floor: 2, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_b5dc98, name: 공학 1호관 공과대학 외래강사실, aliases: [공과대학 외래강사실], building: d2_eng1, floor: 2, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_8fb080, name: 고분자공학전공 학과사무실, building: d2_eng1, floor: 2, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_f1cb76, name: 화학전공 학생회실, building: d2_eng1, floor: 2, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_3b1c2e, name: 우주항공공학전공학 학생회실, building: d2_eng1, floor: 2, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_0122eb, name: 공과대학 정독실, building: d2_eng1, floor: 3, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_00ecaa, name: 건축학부 학생회실, building: d2_eng1, floor: 3, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d2_52fe44, name: 고분자공학전공 학생회실, building: d2_eng1, floor: 3, source: '캠퍼스맵 공학 1호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d3_f919c0, name: 공학 2호관 공과대학 외래강사실, aliases: [공과대학 외래강사실], building: d3_eng2, floor: 1, source: '캠퍼스맵 공학 2호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d3_42defe, name: 공과대학 전산실, building: d3_eng2, floor: 3, source: '캠퍼스맵 공학 2호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d3_505524, name: 융합산업학과(야) 학생회실, building: d3_eng2, floor: 3, source: '캠퍼스맵 공학 2호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d3_89dcb1, name: 환경공학과 학생회실, building: d3_eng2, floor: 3, source: '캠퍼스맵 공학 2호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d4_190ae8, name: 공과대학 합동강의실, building: d4_eng3, floor: -1, source: '캠퍼스맵 공학 3호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d4_8d4a44, name: 정보통신공학전공 학생회실, building: d4_eng3, floor: 1, source: '캠퍼스맵 공학 3호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d4_cf9db3, name: 멀티미디어공학전공 학과사무실, building: d4_eng3, floor: 2, source: '캠퍼스맵 공학 3호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d4_8a9f40, name: 전기공학전공 교수연구실, building: d4_eng3, floor: 4, source: '캠퍼스맵 공학 3호관(우주항공첨단소재스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_136981, name: 학군단 체력단련실, building: d5_rotc, floor: 1, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_cc18cd, name: 단장실, building: d5_rotc, floor: 2, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_b719b8, name: 학군단 역사관, aliases: [역사관], building: d5_rotc, floor: 2, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_26ddd1, name: 훈육관실, building: d5_rotc, floor: 2, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_7d458f, name: 보안장비보관실, building: d5_rotc, floor: 2, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_841ead, name: 획득관실, building: d5_rotc, floor: 3, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_4b5c8b, name: 자치위원실, building: d5_rotc, floor: 3, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_d5_d985fc, name: 교보재실, building: d5_rotc, floor: 3, source: '캠퍼스맵 학군단 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_7797ec, name: 학생회관 총학생회실, aliases: [총학생회실], building: e1_student_union, floor: 2, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_b8adf4, name: 언론사 방송국, building: e1_student_union, floor: 2, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_0c7824, name: 사회봉사단 봉사실, building: e1_student_union, floor: 3, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_7964d3, name: 교육기부 활동실, building: e1_student_union, floor: 3, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_ae1ab1, name: 동아리 연합회실, building: e1_student_union, floor: 3, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_880e96, name: 언론사 사무실, building: e1_student_union, floor: 3, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_a69ee2, name: 영자신문사, building: e1_student_union, floor: 3, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_d973de, name: 홍보대사실, building: e1_student_union, floor: 3, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e1_4044c7, name: 총학생회 다목적실, building: e1_student_union, floor: 4, source: '캠퍼스맵 학생회관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_970289, name: 수학교육과 세미나실, building: e2_basic_edu, floor: 1, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_bf1411, name: 조리과학과 실험실, building: e2_basic_edu, floor: 1, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_60c481, name: 과학영재교육원 행정실, building: e2_basic_edu, floor: 1, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_1c5fc7, name: 예비군 연대, building: e2_basic_edu, floor: 2, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_b37bdd, name: 학군단 안보객원교수실, building: e2_basic_edu, floor: 2, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_d89b30, name: 교육혁신본부 세미나실, building: e2_basic_edu, floor: 3, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_30c3a4, name: 자유전공학부 학생회실, building: e2_basic_edu, floor: 3, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_69e917, name: 미래융합대학 학과사무실, building: e2_basic_edu, floor: 3, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_9a94b3, name: 인재양성원 행정실, building: e2_basic_edu, floor: 4, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_0545f6, name: 인재양성원 정독실, building: e2_basic_edu, floor: 4, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_81b50e, name: 교육혁신본부 외래강사실, building: e2_basic_edu, floor: 4, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e2_b991c0, name: 약학과 교육용실험실(실습약국), building: e2_basic_edu, floor: 4, source: '캠퍼스맵 기초교육관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_3e32df, name: 교육연수원, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_519fa0, name: 사범대학 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_7fb523, name: 국어교육과 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_09955b, name: 영어교육과 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_61c8a8, name: 사회교육과 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_388f02, name: 행정실장실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_e7e2ca, name: 농업교육과 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_60a54a, name: 환경교육과 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_3fb599, name: 화학교육과 학생회실, building: e3_edu1, floor: 1, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e3_3e56e2, name: 수학교육과 학생회실, building: e3_edu1, floor: 3, source: '캠퍼스맵 사범대학1호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e4_bb8924, name: 사범대학 합동강의실, building: e4_edu2, floor: -1, source: '캠퍼스맵 사범대학2호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e5_329d8f, name: 생물학과 학과사무실, building: e5_edu3, floor: 1, source: '캠퍼스맵 사범대학3호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e5_5ebf17, name: 기초의화학과 사무실, building: e5_edu3, floor: 4, source: '캠퍼스맵 사범대학3호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e5_1aa361, name: 기초의화학과 학생회실, building: e5_edu3, floor: 4, source: '캠퍼스맵 사범대학3호관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e6_67bc60, name: 외국인사회통합센터 행정실, building: e6_future, floor: 4, source: '캠퍼스맵 미래창조관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_2aaef5, name: 사회과학대학 행정실장실, building: e7_social, floor: 1, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_719748, name: 사회과학대학 정독실, building: e7_social, floor: 1, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_8d8243, name: 대학원 정독실, building: e7_social, floor: 1, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_30cdb0, name: 대학원 동창회 사무실, building: e7_social, floor: 1, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_06cbd4, name: 물류학과 학생회실, building: e7_social, floor: 1, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_18d0ab, name: 사회과학대학 학생회실, building: e7_social, floor: 2, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_6777a2, name: 경제학과 학생회실, building: e7_social, floor: 2, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_8e6153, name: 회계학과 학생회실, building: e7_social, floor: 2, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_2d0f29, name: 물류비즈니스학과 학생회실, building: e7_social, floor: 3, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_f20cdb, name: 행정학과 학생회실, building: e7_social, floor: 3, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_e71ada, name: 무역학과 학생회실, building: e7_social, floor: 3, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_862676, name: 경영학과 학생회실, building: e7_social, floor: 4, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_a30bfb, name: 물류비즈니스학과 학과사무실, building: e7_social, floor: 4, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e7_9adb85, name: 법학과 학생회실, building: e7_social, floor: 5, source: '캠퍼스맵 사회과학관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_9bb91a, name: 인문예술대학 학생회실, building: e8_humanities, floor: 1, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_06a3fb, name: 만화애니메이션학과 학생회실, building: e8_humanities, floor: 1, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_490474, name: 인문예술대학 학장실, building: e8_humanities, floor: 2, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_125bd6, name: 영상디자인학과 학생회실, building: e8_humanities, floor: 2, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_a7a0b2, name: 문예창작학과 학생회실, building: e8_humanities, floor: 4, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_a1235d, name: 사학전공 학생회실, building: e8_humanities, floor: 5, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_fc8560, name: 철학전공 학생회실, building: e8_humanities, floor: 5, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_2817bd, name: 일본어일본문화학과 학생회실, building: e8_humanities, floor: 6, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_ae499d, name: 중어중문학과 학생회실, building: e8_humanities, floor: 6, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_e8_89e5d5, name: 피아노실습실(24개), building: e8_humanities, floor: 7, source: '캠퍼스맵 인문예술관(애니메이션문화콘텐츠스쿨) 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_399282, name: 평생교육원 세미나실, building: f1_convention, floor: 2, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_e24924, name: 미래융합대학 성인학습자 교육과정 지원시설, building: f1_convention, floor: 2, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_4357d4, name: 발전지원재단 범민접견실, building: f1_convention, floor: 2, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_e05079, name: 발전지원재단 범민아카데미, building: f1_convention, floor: 2, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_0c095a, name: 창업지원단, building: f1_convention, floor: 3, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_48c276, name: 창업지원단 센터장실, building: f1_convention, floor: 4, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_67ebbb, name: 창업지원단 창업동아리실, building: f1_convention, floor: 4, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_fff009, name: 교육혁신본부 스튜디오, building: f1_convention, floor: 4, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f1_e56fb0, name: 미래융합대학 행정실, building: f1_convention, floor: 2, source: '캠퍼스맵 국제문화컨벤션관 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}
+  - {id: room_f2_4a3578, name: 순천시건강가정다문화가족지원센터 사무실, building: f2_lifelong, floor: 1, source: '캠퍼스맵 평생교육원 상세 https://www.scnu.ac.kr/SCNU/campus/kakao/view.do?mi=1182 (지도 등록 2026-09-02, 자동 수집 2026-12-20)'}

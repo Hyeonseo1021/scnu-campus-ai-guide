@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캠퍼스 온톨로지 SPARQL</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fb,#0b111c);--ink:light-dark(#0f1b2d,#eaf1fb);--quiet:light-dark(#4a5a70,#a9b8cc);
+--line:light-dark(#d5deea,#25324a);--card:light-dark(#fff,#111a29);--blue:#1452b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:22px;margin:0 0 4px}
+p{margin:0 0 16px;color:var(--quiet)}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.run{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700;padding:8px 20px}
+button:focus-visible,textarea:focus-visible{outline:3px solid #ff5a36;outline-offset:2px}
+textarea{width:100%;min-height:190px;font:13px/1.5 ui-monospace,Consolas,monospace;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.bar{display:flex;align-items:center;gap:16px;margin:10px 0 18px}
+.bar label{color:var(--quiet)}
+#note{color:var(--quiet)}
+.wrap{overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--card);font-weight:700}
+td{font-variant-numeric:tabular-nums}
+.err{color:#c2412d}
+</style>
+</head>
+<body>
+<main>
+<h1>캠퍼스 온톨로지 SPARQL</h1>
+<p>키오스크가 쓰는 온톨로지에 직접 질의합니다. 기본은 OWL 2 RL 추론을 마친 그래프이고, 읽기 전용입니다. 접두어 scnu:, schema:, rdfs:, owl:, skos: 는 미리 붙어 있습니다.</p>
+<div class="ex" id="ex"></div>
+<textarea id="q" spellcheck="false" aria-label="SPARQL 질의"></textarea>
+<div class="bar">
+  <button class="run" id="run">실행</button>
+  <label><input type="checkbox" id="inf" checked> 추론 후 그래프</label>
+  <span id="note" aria-live="polite"></span>
+</div>
+<div class="wrap" id="out"></div>
+</main>
+<script>
+const EX = [
+  ["학생회관에 있는 곳 (contains = locatedIn의 반대)",
+`SELECT ?name ?floor WHERE {
+  scnu:e1_student_union scnu:contains ?x .
+  ?x rdfs:label ?name . FILTER(lang(?name) = "ko")
+  OPTIONAL { ?x scnu:floor ?floor }
+} ORDER BY ?floor ?name`],
+  ["주말에도 여는 시설 (정의된 클래스)",
+`SELECT ?name WHERE {
+  ?x a scnu:WeekendOpenFacility ; rdfs:label ?name .
+  FILTER(lang(?name) = "ko")
+}`],
+  ["우주항공첨단소재스쿨의 전공과 사무실 건물",
+`SELECT ?major ?building WHERE {
+  scnu:u_ama scnu:hasPart ?m .
+  ?m rdfs:label ?major . FILTER(lang(?major) = "ko")
+  OPTIONAL { ?m scnu:locatedIn ?b . ?b a scnu:Building ; rdfs:label ?building . FILTER(lang(?building) = "ko") }
+} ORDER BY ?major`],
+  ["휴학 질문의 문서 검색 범위 (relevantDocument)",
+`SELECT ?title ?url WHERE {
+  scnu:proc_leave scnu:relevantDocument ?d .
+  ?d rdfs:label ?title ; schema:url ?url .
+}`],
+  ["클래스별 개체 수",
+`SELECT ?class (COUNT(?x) AS ?n) WHERE {
+  ?x a ?class . FILTER(STRSTARTS(STR(?class), STR(scnu:)) || STRSTARTS(STR(?class), STR(schema:)))
+} GROUP BY ?class ORDER BY DESC(?n) LIMIT 25`],
+];
+const q = document.getElementById("q"), out = document.getElementById("out"), note = document.getElementById("note");
+const ex = document.getElementById("ex");
+EX.forEach(([label, text], i) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = () => { q.value = text; run(); };
+  ex.appendChild(b);
+});
+q.value = EX[0][1];
+const short = v => v.replace("https://scnu-kiosk.example/ontology#", "scnu:").replace("https://schema.org/", "schema:");
+async function run() {
+  note.textContent = "질의 중…"; out.innerHTML = "";
+  const t0 = performance.now();
+  const res = await fetch("/sparql?inferred=" + document.getElementById("inf").checked, {
+    method: "POST", headers: {"Content-Type": "application/sparql-query"}, body: q.value});
+  const ms = Math.round(performance.now() - t0);
+  if (!res.ok) { const e = await res.json().catch(() => ({error: res.statusText})); note.innerHTML = ""; out.innerHTML = `<p class="err" style="padding:12px">${esc(e.error)}</p>`; return; }
+  if (!(res.headers.get("content-type") || "").includes("json")) {
+    out.innerHTML = `<pre style="padding:12px;margin:0">${esc(await res.text())}</pre>`; note.textContent = `${ms}ms`; return;
+  }
+  const j = await res.json();
+  if ("boolean" in j) { out.innerHTML = `<p style="padding:12px">${j.boolean}</p>`; note.textContent = `${ms}ms`; return; }
+  const vars = j.head.vars, rows = j.results.bindings;
+  note.textContent = `${rows.length}행 · ${ms}ms`;
+  out.innerHTML = `<table><thead><tr>${vars.map(v => `<th>${esc(v)}</th>`).join("")}</tr></thead><tbody>` +
+    rows.map(r => `<tr>${vars.map(v => `<td>${r[v] ? esc(short(r[v].value)) : ""}</td>`).join("")}</tr>`).join("") + "</tbody></table>";
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+document.getElementById("run").onclick = run;
+q.addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run(); });
+</script>
+</body>
+</html>

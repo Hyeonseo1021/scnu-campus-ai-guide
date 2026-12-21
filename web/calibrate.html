@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>마이크 감도 보정 · 학교용 AI 도우미</title>
+  <style>
+    body {font: 16px/1.6 system-ui, sans-serif; max-width: 780px; margin: 2rem auto; padding: 0 1rem; color: #172334; background: #f8fafc}
+    h1 {line-height: 1.25}
+    .card {background: white; border: 1px solid #d6deea; border-radius: 12px; padding: 1.2rem; margin: 1rem 0}
+    button {font: inherit; padding: .55rem .8rem; margin: .2rem .3rem .2rem 0; border: 1px solid #64748b; border-radius: 8px; background: white; cursor: pointer}
+    button:disabled {opacity: .5; cursor: default}
+    progress {width: 100%; height: 1.1rem}
+    #status, #recommendation {min-height: 1.6em}
+    #status {font-weight: 600}
+    #error {color: #a32222}
+    code {background: #e8edf5; padding: .1rem .25rem; border-radius: 4px}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>마이크 감도 보정</h1>
+    <p>일반 대화 화면에서 <strong>대화 종료</strong>를 누른 뒤 진행하세요. 이 페이지는 같은 마이크 설정으로 음량만 측정합니다. 음성 파일이나 말한 내용은 저장하거나 서버에 보내지 않습니다.</p>
+    <div class="card">
+      <button id="mic-start">마이크 켜기</button>
+      <button id="mic-stop" disabled>마이크 끄기</button>
+      <p id="mic-settings"></p>
+      <label for="level">현재 입력 음량</label>
+      <progress id="level" max="0.05" value="0"></progress>
+      <output id="level-value">0.0000</output>
+    </div>
+    <div class="card">
+      <h2>1. 가까운 사용자</h2>
+      <p>화면 앞 30~50cm에서 평소 목소리로 4초 동안 말하세요. 3번 측정하면 좋습니다.</p>
+      <button id="near" disabled>가까운 말 측정</button>
+      <ol id="near-results"></ol>
+    </div>
+    <div class="card">
+      <h2>2. 주변 대화</h2>
+      <p>사람이 화면에서 1~2m 떨어져 평소 목소리로 4초 동안 말하게 하세요. 옆쪽과 뒤쪽에서도 측정하면 좋습니다.</p>
+      <button id="far" disabled>먼 말 측정</button>
+      <ol id="far-results"></ol>
+    </div>
+    <div class="card">
+      <p id="status" role="status" aria-live="polite">마이크를 켜고 측정을 시작하세요.</p>
+      <p id="recommendation" aria-live="polite"></p>
+      <button id="reset">측정값 초기화</button>
+    </div>
+    <p>추천값은 음량 기준의 출발점입니다. VAD와 실제 주변 소음 때문에 가까운 말 누락·먼 말 오인식은 별도로 확인해야 합니다.</p>
+  </main>
+  <script src="/static/calibration-math.js"></script>
+  <script src="/static/calibrate.js"></script>
+</body>
+</html>

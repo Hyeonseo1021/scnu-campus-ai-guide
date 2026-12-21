@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>국립순천대 캠퍼스 도우미</title>
+<link rel="stylesheet" href="/static/kiosk.css">
+</head>
+<body>
+<div class="room">
+<div class="kwrap"><div class="kiosk intro" id="kioskScreen">
+  <div class="introhead">
+    <span class="info" aria-hidden="true">i</span>
+    <div class="ih-title"><b>AI 안내원</b><small>AI Campus Guide</small></div>
+    <span class="ih-school">국립순천대학교</span>
+  </div>
+  <div class="top">
+    <h1><span id="ttl">국립순천대 캠퍼스 도우미</span><small id="here">AI 안내원 </small></h1>
+    <button class="tb" id="bigtxt" aria-pressed="false">글자 크게</button>
+    <button class="tb" id="home">처음으로</button>
+  </div>
+  <section class="stage" aria-label="안내 도우미">
+    <div class="bubble" aria-live="polite">
+      <div class="who" id="who">AI 안내원 </div>
+      <p class="said" id="question" hidden></p>
+      <div id="answer"></div>
+      <p class="err" id="error" role="alert"></p>
+    </div>
+    <div class="avatar" id="avatar"><canvas id="pxbot" aria-label="AI 안내원  (픽셀 로봇)"></canvas></div>
+    <button class="touchcard" id="begin"><b>시작하려면 터치하세요</b><span>Touch to start</span></button>
+    <div class="langs" id="langs" role="group" aria-label="언어">
+      <button data-lang="ko" aria-pressed="true">한국어</button><button data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </section>
+  <nav class="tiles" id="tiles"></nav>
+  <form class="ask" id="ask">
+    <button type="button" class="mic" id="start">말하기</button>
+    <button type="button" class="mic" id="stop" hidden>마이크 끄기</button>
+    <input id="q" autocomplete="off" placeholder="또는 글자로 입력" aria-label="질문">
+    <button type="submit" id="askbtn">묻기</button>
+  </form>
+  <div class="modal" id="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+      <div class="sheethead"><h2 id="mtitle"></h2><button class="close" id="mclose" aria-label="닫기">닫기 ✕</button></div>
+      <div class="sheetbody" id="panel"></div>
+    </div>
+  </div>
+</div></div>
+<aside class="ops" id="ops">
+  <div class="box" id="why">
+    <h2>온톨로지</h2>
+    <ol class="steps" id="steps"></ol>
+  </div>
+  <p class="foot" id="foot"></p>
+</aside>
+</div>
+<script src="/static/vendor/qrcode.js"></script>
+<script src="/static/pixel-robot.js"></script>
+<script type="module" src="/static/kiosk.js"></script>
+</body>
+</html>

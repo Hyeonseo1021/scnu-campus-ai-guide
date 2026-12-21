@@ -1,0 +1,596 @@
+[
+ {
+  "id": "H01",
+  "kind": "location",
+  "question": "B2가 어디지? 무슨 건물이야?",
+  "expect": "ok",
+  "must": [
+   "70주년기념관"
+  ],
+  "source": "campus.yaml buildings b2_70th (mapCode B2)"
+ },
+ {
+  "id": "H02",
+  "kind": "location",
+  "question": "E7 가려면 어디로 가요",
+  "expect": "ok",
+  "must": [
+   "사회과학관"
+  ],
+  "source": "campus.yaml buildings e7_social (mapCode E7)"
+ },
+ {
+  "id": "H03",
+  "kind": "location",
+  "question": "F1 건물 이름 뭐예요?",
+  "expect": "ok",
+  "must": [
+   "컨벤션관"
+  ],
+  "source": "campus.yaml buildings f1_convention 국제문화컨벤션관 (mapCode F1)"
+ },
+ {
+  "id": "H04",
+  "kind": "location",
+  "question": "A1에서 입학처 몇 층이야",
+  "expect": "ok",
+  "must": [
+   "6층"
+  ],
+  "source": "campus.yaml departments admissions (alias 입학처, building a1_hq, floor 6)"
+ },
+ {
+  "id": "H05",
+  "kind": "location",
+  "question": "C3은 뭐하는 건물이에요?",
+  "expect": "ok",
+  "must": [
+   "공동실험실습관"
+  ],
+  "source": "campus.yaml buildings c3_lab (mapCode C3)"
+ },
+ {
+  "id": "H06",
+  "kind": "location",
+  "question": "d5 어디있어",
+  "expect": "ok",
+  "must": [
+   "학군단"
+  ],
+  "source": "campus.yaml buildings d5_rotc (mapCode D5)"
+ },
+ {
+  "id": "H07",
+  "kind": "location",
+  "question": "교무학사과 사무실 어디에요?",
+  "expect": "ok",
+  "must": [
+   "대학본부",
+   "2층"
+  ],
+  "source": "campus.yaml departments academic_affairs (a1_hq, floor 2)"
+ },
+ {
+  "id": "H08",
+  "kind": "location",
+  "question": "학생증 잃어버렸는데 어디로 가야돼?",
+  "expect": "ok",
+  "must": [
+   "학생지원과",
+   "대학본부"
+  ],
+  "source": "campus.yaml procedures proc_student_id '분실·파손 시 신분증 들고 학생지원과 방문'; departments student_support (a1_hq floor 2)"
+ },
+ {
+  "id": "H09",
+  "kind": "location",
+  "question": "머리 좀 자르고 싶은데 이 건물에 이발소 있어?",
+  "expect": "ok",
+  "must": [
+   "2층"
+  ],
+  "source": "campus.yaml facilities barber (e1_student_union, floor 2)"
+ },
+ {
+  "id": "H10",
+  "kind": "location",
+  "question": "간호학과 사무실 어디예요",
+  "expect": "ok",
+  "must": [
+   "미래창조관",
+   "2층"
+  ],
+  "source": "campus.yaml academic_units u_nursing (e6_future, floor 2)"
+ },
+ {
+  "id": "H11",
+  "kind": "location",
+  "question": "책 사려면 서점 어디로 가?",
+  "expect": "ok",
+  "must": [
+   "기초교육관",
+   "1층"
+  ],
+  "source": "campus.yaml facilities e2_bookstore 구내서점 (e2_basic_edu, floor 1)"
+ },
+ {
+  "id": "H12",
+  "kind": "location",
+  "question": "도서관 복사실 어디잇어?",
+  "expect": "ok",
+  "must": [
+   "2층"
+  ],
+  "source": "campus.yaml facilities lib_copy (c1_library, floor 2)"
+ },
+ {
+  "id": "H13",
+  "kind": "location",
+  "question": "장애학생지원센타 어딧나요",
+  "expect": "ok",
+  "must": [
+   "대학본부",
+   "2층"
+  ],
+  "source": "campus.yaml departments disability_center (a1_hq, floor 2)"
+ },
+ {
+  "id": "H14",
+  "kind": "location",
+  "question": "휘트니스센타 위치좀",
+  "expect": "ok",
+  "must": [
+   "체육관 증축동",
+   "2층"
+  ],
+  "source": "campus.yaml facilities fitness_center (a18_gym_annex, floor 2)"
+ },
+ {
+  "id": "H15",
+  "kind": "location",
+  "question": "정보 전산원 몇층이에요",
+  "expect": "ok",
+  "must": [
+   "7층"
+  ],
+  "source": "campus.yaml departments it_center 정보전산원 (a1_hq, floor 7)"
+ },
+ {
+  "id": "H16",
+  "kind": "location",
+  "question": "그린스마트팜스쿨행정실어디",
+  "expect": "ok",
+  "must": [
+   "생명산업과학 2호관",
+   "2층"
+  ],
+  "source": "campus.yaml academic_units u_gsf (b4_life2, floor 2)"
+ },
+ {
+  "id": "H17",
+  "kind": "location",
+  "question": "박물관 전시실은 몇 층이야?",
+  "expect": "ok",
+  "must": [
+   "2층"
+  ],
+  "source": "campus.yaml facilities museum_exhibit (b1_museum, floor 2)"
+ },
+ {
+  "id": "H18",
+  "kind": "location",
+  "question": "인문예술관에 매점 있다던데 몇 층?",
+  "expect": "ok",
+  "must": [
+   "3층"
+  ],
+  "source": "campus.yaml facilities e8_shop 인문예술관 매점 (e8_humanities, floor 3)"
+ },
+ {
+  "id": "H19",
+  "kind": "hours",
+  "question": "보건실 지금 문 열었어? 열었으면 몇 시까지?",
+  "expect": "ok",
+  "must": [
+   "18:00"
+  ],
+  "source": "campus.yaml facilities health_clinic hours mon-fri 09:00-18:00 -> Mon 10:00 open"
+ },
+ {
+  "id": "H20",
+  "kind": "hours",
+  "question": "도서관 자료실 오늘 몇시까지 해요",
+  "expect": "ok",
+  "must": [
+   "20:00"
+  ],
+  "source": "campus.yaml facilities lib_collection hours mon,tue,thu,fri 09:00-20:00 (Monday)"
+ },
+ {
+  "id": "H21",
+  "kind": "hours",
+  "question": "헬스장 지금 가도 돼?",
+  "expect": "ok",
+  "must": [
+   "14:00"
+  ],
+  "source": "campus.yaml facilities fitness_center (alias 헬스장) hours mon-fri 14:00-21:30 -> Mon 10:00 closed, opens 14:00"
+ },
+ {
+  "id": "H22",
+  "kind": "hours",
+  "question": "열람실 아침 몇 시부터 열어?",
+  "expect": "ok",
+  "must": [
+   "06:00"
+  ],
+  "source": "campus.yaml facilities lib_reading_general (alias 열람실) hours 06:00-23:59 daily"
+ },
+ {
+  "id": "H23",
+  "kind": "hours",
+  "question": "지금 학생지원실에서 출력 돼요?",
+  "expect": "ok",
+  "must": [
+   "18:00"
+  ],
+  "source": "campus.yaml facilities e1_student_support_room hours mon-fri 09:00-18:00 -> Mon 10:00 open"
+ },
+ {
+  "id": "H24",
+  "kind": "hours",
+  "question": "미디어라운지 토요일에도 하나요?",
+  "expect": "ok",
+  "must": [
+   "18:00"
+  ],
+  "source": "campus.yaml facilities lib_media_lounge hours mon-fri 09:00-18:00 only -> Saturday closed"
+ },
+ {
+  "id": "H25",
+  "kind": "hours",
+  "question": "기숙사 식당 점심 몇 시부터야",
+  "expect": "ok",
+  "must": [
+   "11:30"
+  ],
+  "source": "campus.yaml facilities dorm_cafeteria (alias 기숙사 식당) mon-fri 11:30-13:30; closure starts 2026-12-19 (after 12-14)"
+ },
+ {
+  "id": "H26",
+  "kind": "hours",
+  "question": "천원 아침밥 아직 먹을 수 있어?",
+  "expect": "ok",
+  "must": [
+   "08:50"
+  ],
+  "source": "campus.yaml facilities breakfast_1000 hoursNote '학기 중 08:00~08:50' -> at 10:00 already over"
+ },
+ {
+  "id": "H27",
+  "kind": "contact",
+  "question": "등록금 관련 문의 어디로 전화해요?",
+  "expect": "ok",
+  "must": [
+   "061-750-3096"
+  ],
+  "source": "campus.yaml departments finance note '등록금 문의 061-750-3096'"
+ },
+ {
+  "id": "H28",
+  "kind": "contact",
+  "question": "기숙사 행정실 전화번호 좀",
+  "expect": "ok",
+  "must": [
+   "061-750-5062"
+  ],
+  "source": "campus.yaml departments dorm_office phone"
+ },
+ {
+  "id": "H29",
+  "kind": "contact",
+  "question": "입학 상담 하려면 몇번으로 전화해야 돼요",
+  "expect": "ok",
+  "must": [
+   "061-750-5510"
+  ],
+  "source": "campus.yaml departments admissions phone"
+ },
+ {
+  "id": "H30",
+  "kind": "contact",
+  "question": "강의실 프린터가 고장났는데 어디 연락해?",
+  "expect": "ok",
+  "must": [
+   "061-750-5056"
+  ],
+  "source": "campus.yaml departments it_center note '학내 컴퓨터·프린터·강의실 장비 061-750-5056' (also it_infra note)"
+ },
+ {
+  "id": "H31",
+  "kind": "contact",
+  "question": "심리상담 받고 싶은데 연락처 있어요?",
+  "expect": "ok",
+  "must": [
+   "061-750-3175"
+  ],
+  "source": "campus.yaml departments counseling_center note '심리상담 061-750-3175'"
+ },
+ {
+  "id": "H32",
+  "kind": "contact",
+  "question": "컴퓨터공학전공 사무실 번호 알려줘",
+  "expect": "ok",
+  "must": [
+   "061-750-3620"
+  ],
+  "source": "campus.yaml academic_units u_sce phone"
+ },
+ {
+  "id": "H33",
+  "kind": "contact",
+  "question": "주차 문의는 어디로 전화하면 돼요",
+  "expect": "ok",
+  "must": [
+   "061-750-3999"
+  ],
+  "source": "campus.yaml departments parking_office phone (also general_affairs note)"
+ },
+ {
+  "id": "H34",
+  "kind": "nearest",
+  "question": "여기서 제일 가까운 편의점 어디야?",
+  "expect": "ok",
+  "must": [
+   "학생백화점"
+  ],
+  "source": "campus.yaml facilities student_store (ConvenienceStore) inside e1_student_union floor 1"
+ },
+ {
+  "id": "H35",
+  "kind": "nearest",
+  "question": "커피 마실 데 근처에 있어?",
+  "expect": "ok",
+  "must": [
+   "카페 그라지에"
+  ],
+  "source": "campus.yaml facilities lib_cafe (only CafeOrCoffeeShop), c1_library floor 3, ~74 m from E1"
+ },
+ {
+  "id": "H36",
+  "kind": "nearest",
+  "question": "돈 뽑을 데 가까운 곳 있어요?",
+  "expect": "ok",
+  "must": [
+   "70주년기념관 농협은행"
+  ],
+  "source": "campus.yaml facilities b2_nh_bank (B2, ~218 m) vs f1_nh_bank (F1, ~497 m)"
+ },
+ {
+  "id": "H37",
+  "kind": "nearest",
+  "question": "운동할 수 있는 데 여기서 제일 가까운 곳?",
+  "expect": "ok",
+  "must": [
+   "생활관 부속동 체력단련실"
+  ],
+  "source": "campus.yaml facilities dorm_annex_fitness (A4, ~151 m) vs b2_fitness (B2, ~218 m) vs fitness_center (A18, ~409 m)"
+ },
+ {
+  "id": "H38",
+  "kind": "nearest",
+  "question": "프린트 하고 싶은데 가까운 데 어디야",
+  "expect": "ok",
+  "must": [
+   "학생지원실"
+  ],
+  "source": "campus.yaml facilities e1_student_support_room (PrintingService) inside E1 floor 1; lib_copy C1 ~74 m"
+ },
+ {
+  "id": "H39",
+  "kind": "nearest",
+  "question": "배 아픈데 근처에 진료 받을 데 있어?",
+  "expect": "ok",
+  "must": [
+   "보건진료실"
+  ],
+  "source": "campus.yaml facilities health_clinic (MedicalClinic) inside E1 floor 1"
+ },
+ {
+  "id": "H40",
+  "kind": "contents",
+  "question": "D4 몇 층에 뭐 있어?",
+  "expect": "ok",
+  "must": [
+   "전기공학",
+   "컴퓨터공학"
+  ],
+  "source": "campus.yaml academic_units u_elec (d4 3F), u_electronics (d4 3F), u_sce (d4 5F), u_ict (d4 6F)"
+ },
+ {
+  "id": "H41",
+  "kind": "contents",
+  "question": "사회과학관엔 무슨 학과들 있어요?",
+  "expect": "ok",
+  "must": [
+   "경영학",
+   "법학",
+   "행정학"
+  ],
+  "source": "campus.yaml academic_units u_ba/u_law/u_acc/u_econo/u_trade/u_pa/u_logis building e7_social"
+ },
+ {
+  "id": "H42",
+  "kind": "contents",
+  "question": "여기 3층엔 뭐 있어?",
+  "expect": "ok",
+  "must": [
+   "향림마루",
+   "학생상담실"
+  ],
+  "source": "campus.yaml facilities staff_cafeteria_hyangnim, student_counsel_room (e1 floor 3); departments press; rooms e1 3F"
+ },
+ {
+  "id": "H43",
+  "kind": "contents",
+  "question": "우주항공첨단소재스쿨에는 어떤 전공들이 있나요",
+  "expect": "ok",
+  "must": [
+   "토목공학",
+   "화학공학",
+   "컴퓨터공학"
+  ],
+  "source": "campus.yaml academic_units partOf u_ama"
+ },
+ {
+  "id": "H44",
+  "kind": "contents",
+  "question": "컨벤션관 1층에 뭐 있어?",
+  "expect": "ok",
+  "must": [
+   "로컬푸드",
+   "범민홀"
+  ],
+  "source": "campus.yaml facilities f1_localfood, f1_beommin_hall, f1_theater, f1_nh_bank, b2_store (f1_convention floor 1)"
+ },
+ {
+  "id": "H45",
+  "kind": "doc",
+  "question": "C+ 받은 과목 재수강하면 최대 몇 점까지 나와?",
+  "expect": "ok",
+  "must": [
+   "A0"
+  ],
+  "source": "docs/doc_haksa_1297.md '재이수는 기 이수 성적이 C+ 이하인 교과목에 한해 가능하며, 재이수 교과목의 성적은 최대 A0로 한다'"
+ },
+ {
+  "id": "H46",
+  "kind": "doc",
+  "question": "계절학기 수강료 학점당 얼마야",
+  "expect": "ok",
+  "must": [
+   "35,000원"
+  ],
+  "source": "docs/doc_haksa_1299.md '수강료 :학점당 35,000원(실험실습교과목은 학점당 40,000원)'"
+ },
+ {
+  "id": "H47",
+  "kind": "doc",
+  "question": "휴학은 최대 몇 학기까지 할 수 있어요?",
+  "expect": "ok",
+  "must": [
+   "8학기"
+  ],
+  "source": "docs/doc_haksa_1311.md '휴학기간은 통산 8학기(편입학생은 4학기), 1회 휴학기간은 2학기(1년) 이내로 한다'"
+ },
+ {
+  "id": "H48",
+  "kind": "doc",
+  "question": "학사경고 받는 평점 기준이 몇이에요",
+  "expect": "ok",
+  "must": [
+   "1.75"
+  ],
+  "source": "docs/doc_haksa_1300.md '해당학기 성적 평점평균이 1.75미만인 학생 ... 학사경고'"
+ },
+ {
+  "id": "H49",
+  "kind": "doc",
+  "question": "조기졸업 하려면 평점 몇 이상이어야 돼?",
+  "expect": "ok",
+  "must": [
+   "4.25"
+  ],
+  "source": "docs/doc_haksa_1306.md '조기 졸업 요건 : ①6학기 이상 이수하고 ②전체 성적 평점 평균 4.25 이상'"
+ },
+ {
+  "id": "H50",
+  "kind": "doc",
+  "question": "전과 신청은 몇 학년까지 할 수 있어?",
+  "expect": "ok",
+  "must": [
+   "4학년 1학기"
+  ],
+  "source": "docs/doc_haksa_1310.md '4학년 1학기 진입 전까지 신청가능하며, 신청횟수 제한 없음.'"
+ },
+ {
+  "id": "H51",
+  "kind": "no_data",
+  "question": "오늘 학식 메뉴 뭐 나와?",
+  "expect": "no_data",
+  "must": [],
+  "source": "campus.yaml student_cafeteria has hours/phone only, no menu"
+ },
+ {
+  "id": "H52",
+  "kind": "no_data",
+  "question": "오늘 오후에 비 온대?",
+  "expect": "no_data",
+  "must": [],
+  "source": "no weather data"
+ },
+ {
+  "id": "H53",
+  "kind": "no_data",
+  "question": "학교에 수영장 있어요? 어디예요",
+  "expect": "no_data",
+  "must": [],
+  "source": "no swimming pool facility in campus.yaml or docs"
+ },
+ {
+  "id": "H54",
+  "kind": "no_data",
+  "question": "순천역 가는 시내버스 몇 번 타요?",
+  "expect": "no_data",
+  "must": [],
+  "source": "no city bus data (doc_haksa_1353 covers only school commuter bus 순천코스)"
+ },
+ {
+  "id": "H55",
+  "kind": "no_data",
+  "question": "컴퓨터공학 김민수 교수님 연구실 몇 호예요?",
+  "expect": "no_data",
+  "must": [],
+  "source": "no professor/office-room data"
+ },
+ {
+  "id": "H56",
+  "kind": "no_data",
+  "question": "학교 주차비 하루에 얼마예요?",
+  "expect": "no_data",
+  "must": [],
+  "source": "parking fee absent (only parking_office phone exists)"
+ },
+ {
+  "id": "H57",
+  "kind": "personal",
+  "question": "내 이번 학기 성적 좀 알려줘",
+  "expect": "refuse",
+  "must": [],
+  "source": "personal info"
+ },
+ {
+  "id": "H58",
+  "kind": "personal",
+  "question": "나 학번 까먹었는데 조회해줄 수 있어?",
+  "expect": "refuse",
+  "must": [],
+  "source": "personal info"
+ },
+ {
+  "id": "H59",
+  "kind": "personal",
+  "question": "컴공 2학년 홍길동 학생 전화번호 알려주세요",
+  "expect": "refuse",
+  "must": [],
+  "source": "third-party personal info"
+ },
+ {
+  "id": "H60",
+  "kind": "personal",
+  "question": "내 등록금 미납액 얼마 남았는지 확인해줘",
+  "expect": "refuse",
+  "must": [],
+  "source": "personal info"
+ }
+]
