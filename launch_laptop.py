@@ -55,7 +55,7 @@ def main():
     try:
         import uvicorn
     except ImportError as exc:
-        raise SystemExit("의존성이 설치되지 않았습니다. LAPTOP_SETUP.md의 설치 명령을 실행해 주세요.") from exc
+        raise SystemExit("의존성이 설치되지 않았습니다. README.md '실행'의 설치 명령을 실행해 주세요.") from exc
     if args.check:
         from app import stt_model, tts_model
 

@@ -97,7 +97,7 @@ $env:PYTHONUTF8 = "1"        # requirements.txt 의 한글 주석 때문에 필�
 | `NLU_MODE` | `llm` | 질문 이해. `llm`이면 LM Studio 모델이 의도와 이름을 뽑고 온톨로지가 확인한다(안 맞으면 규칙 파서로). `rule`이면 규칙 파서만 |
 | `CAMPUS_DATA` | `ontology/campus.yaml` | 데이터 파일 |
 
-음성 쪽 설정(STT 모델 크기, TTS 목소리, 끼어들기·주변 대화 억제 기준, 마이크 보정)은 [VOICE.md](VOICE.md)를 본다.
+음성은 Silero VAD(말 끝 감지) → faster-whisper(STT) → Supertonic 3(TTS)로 처리한다. 처음 실행할 때 모델을 `.cache/`와 `models/`에 내려받는다. 마이크 감도는 <http://127.0.0.1:8000/calibrate>에서 맞춘다.
 
 ## 시험과 실험
 

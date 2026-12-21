@@ -10,6 +10,9 @@
   휴대폰 번호               campus.yaml 에서 지우고, 평가 기록에 남은 것은 가린다
   .venv, models, .cache, __pycache__, *.bak*  설치물·모델·백업
   service_intro.html        RAG 이전의 옛 소개 파일
+  개발 메모 md 5개           ARCHITECTURE·ENGINE_OPTIONS·INTEGRATION·LAPTOP_SETUP·VOICE (README.md·ONTOLOGY.md 만 남김)
+  tools/package_laptop.py   예전 노트북 배포용 압축 도구
+  presentation.html         발표 자료(코드 저장소에는 두지 않음)
 
 사용법 (프로젝트 루트에서):
     set PYTHONUTF8=1
@@ -29,7 +32,11 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 MARK = ".made_by_make_public"
 SKIP_DIRS = {".venv", ".cache", "models", "__pycache__", ".git", ".pytest_cache", ".backup-before-popup"}
-SKIP_PATHS = {"ontology/docs", "ontology/crawl", "service_intro.html", "school-helper-laptop.zip", ".env"}
+SKIP_PATHS = {"ontology/docs", "ontology/crawl", "service_intro.html", "school-helper-laptop.zip", ".env",
+              # 개발 중 메모(공개 저장소에는 README.md·ONTOLOGY.md 만 둔다)와 예전 노트북 배포 도구
+              "ARCHITECTURE.md", "ENGINE_OPTIONS.md", "INTEGRATION.md", "LAPTOP_SETUP.md", "VOICE.md",
+              "tools/package_laptop.py",
+              "presentation.html"}  # 발표 자료는 저장소가 아니라 따로 제출·공유
 SKIP_FILE = re.compile(r"\.bak\d*$|\.pyc$|\.zip$")
 MOBILE = re.compile(r"01[016789]-\d{3,4}-\d{4}")
 GITIGNORE = """.venv/
